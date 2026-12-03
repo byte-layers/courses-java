@@ -1,0 +1,723 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "spring-boot-configuration-2d",
+ "title": "Régler une application Spring Boot",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "y",
+   "label": "fichier de réglages"
+  },
+  {
+   "tone": "g",
+   "label": "Spring Boot"
+  },
+  {
+   "tone": "b",
+   "label": "source hors du jar"
+  },
+  {
+   "tone": "n",
+   "label": "ignoré"
+  }
+ ],
+ "entities": [
+  {
+   "id": "px",
+   "kind": "node",
+   "at": [
+    -9,
+    -3
+   ],
+   "tone": "n",
+   "size": [
+    9,
+    2.6,
+    1
+   ],
+   "title": "persistence.xml (JPA seul)",
+   "sub": "<property name=… value=…/>"
+  },
+  {
+   "id": "ap",
+   "kind": "node",
+   "at": [
+    -9,
+    3
+   ],
+   "tone": "y",
+   "size": [
+    9,
+    2.6,
+    1
+   ],
+   "title": "application.properties",
+   "sub": "clé=valeur"
+  },
+  {
+   "id": "env",
+   "kind": "node",
+   "at": [
+    5,
+    3
+   ],
+   "tone": "g",
+   "size": [
+    10,
+    3.2,
+    1
+   ],
+   "title": "Environment de Spring",
+   "sub": "toutes les propriétés"
+  },
+  {
+   "id": "ds",
+   "kind": "node",
+   "at": [
+    13,
+    -2
+   ],
+   "tone": "g",
+   "size": [
+    6,
+    2.2,
+    1
+   ],
+   "title": "DataSource",
+   "sub": "spring.datasource.*"
+  },
+  {
+   "id": "web",
+   "kind": "node",
+   "at": [
+    13,
+    2.5
+   ],
+   "tone": "g",
+   "size": [
+    6,
+    2.2,
+    1
+   ],
+   "title": "Tomcat",
+   "sub": "server.port"
+  },
+  {
+   "id": "mine",
+   "kind": "node",
+   "at": [
+    13,
+    7
+   ],
+   "tone": "y",
+   "size": [
+    6,
+    2.2,
+    1
+   ],
+   "title": "votre bean",
+   "sub": "contacts.*"
+  },
+  {
+   "id": "base",
+   "kind": "node",
+   "at": [
+    -9,
+    -3
+   ],
+   "tone": "y",
+   "size": [
+    9.5,
+    2.6,
+    1
+   ],
+   "title": "application.properties",
+   "sub": "greeting=Bonjour"
+  },
+  {
+   "id": "dev",
+   "kind": "node",
+   "at": [
+    -9,
+    3
+   ],
+   "tone": "y",
+   "size": [
+    9.5,
+    2.6,
+    1
+   ],
+   "title": "application-dev.properties",
+   "sub": "greeting=Bonjour (dev)"
+  },
+  {
+   "id": "run",
+   "kind": "node",
+   "at": [
+    3,
+    0
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    3,
+    1
+   ],
+   "title": "démarrage",
+   "sub": "profil actif : aucun"
+  },
+  {
+   "id": "out",
+   "kind": "node",
+   "at": [
+    12,
+    0
+   ],
+   "tone": "g",
+   "size": [
+    6.5,
+    2.4,
+    1
+   ],
+   "title": "greeting",
+   "sub": "Bonjour"
+  },
+  {
+   "id": "o1",
+   "kind": "node",
+   "at": [
+    -7,
+    6
+   ],
+   "tone": "y",
+   "size": [
+    10,
+    2.2,
+    1
+   ],
+   "title": "application.properties (jar)",
+   "sub": "Bonjour"
+  },
+  {
+   "id": "o2",
+   "kind": "node",
+   "at": [
+    -7,
+    2.5
+   ],
+   "tone": "y",
+   "size": [
+    10,
+    2.2,
+    1
+   ],
+   "title": "application-dev.properties",
+   "sub": "Bonjour (dev)"
+  },
+  {
+   "id": "o3",
+   "kind": "node",
+   "at": [
+    -7,
+    -1
+   ],
+   "tone": "b",
+   "size": [
+    10,
+    2.2,
+    1
+   ],
+   "title": "variable d'environnement",
+   "sub": "CONTACTS_GREETING=Salut"
+  },
+  {
+   "id": "o4",
+   "kind": "node",
+   "at": [
+    -7,
+    -4.5
+   ],
+   "tone": "b",
+   "size": [
+    10,
+    2.2,
+    1
+   ],
+   "title": "ligne de commande",
+   "sub": "--contacts.greeting=Hello"
+  },
+  {
+   "id": "res",
+   "kind": "node",
+   "at": [
+    7,
+    1
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    3,
+    1
+   ],
+   "title": "contacts.greeting",
+   "sub": "—"
+  }
+ ],
+ "steps": [
+  {
+   "id": "file",
+   "label": "Le fichier",
+   "title": "Des clés dans un fichier, lues au démarrage",
+   "body": [
+    "Avec JPA seul, persistence.xml réglait la base ; ici, une ligne clé=valeur par réglage."
+   ],
+   "hud": [
+    {
+     "label": "fichier lu",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "px",
+    "ap",
+    "env"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "px",
+       "dim": true
+      }
+     ],
+     "say": "Avec JPA seul, `persistence.xml` portait l'url, l'utilisateur, le dialecte : un fichier **par sujet**, en XML."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "link": [
+      {
+       "from": "ap",
+       "to": "env"
+      }
+     ],
+     "hud": [
+      {
+       "label": "fichier lu",
+       "value": "au démarrage",
+       "tone": "g"
+      }
+     ],
+     "say": "Spring Boot lit un fichier de réglages commun, `application.properties`, et range chaque clé dans son **Environment**."
+    },
+    {
+     "do": "send",
+     "path": [
+      "ap",
+      "env"
+     ],
+     "label": "clé=valeur",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ds",
+      "web"
+     ],
+     "link": [
+      {
+       "from": "env",
+       "to": "ds"
+      },
+      {
+       "from": "env",
+       "to": "web"
+      }
+     ],
+     "say": "Les auto-configurations y lisent leurs clés : `spring.datasource.*` pour la base, `server.port` pour Tomcat.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "env",
+      "ds"
+     ],
+     "label": "spring.datasource.url",
+     "tone": "g"
+    },
+    {
+     "do": "send",
+     "path": [
+      "env",
+      "web"
+     ],
+     "label": "server.port",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "mine"
+     ],
+     "link": [
+      {
+       "from": "env",
+       "to": "mine"
+      }
+     ],
+     "say": "Vos propres clés aussi, avec le préfixe de votre choix : `contacts.greeting`.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "env",
+      "mine"
+     ],
+     "label": "contacts.greeting",
+     "tone": "y"
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "profiles",
+   "label": "Profils",
+   "title": "Un profil ajoute son fichier, qui passe devant",
+   "body": [
+    "application-dev.properties n'est lu que si le profil dev est actif."
+   ],
+   "hud": [
+    {
+     "label": "profil",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "base",
+    "dev",
+    "run",
+    "out"
+   ],
+   "links": [
+    {
+     "from": "base",
+     "to": "run"
+    },
+    {
+     "from": "run",
+     "to": "out"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "dev",
+       "dim": true
+      }
+     ],
+     "hud": [
+      {
+       "label": "profil",
+       "value": "default",
+       "tone": "n"
+      }
+     ],
+     "say": "Sans profil actif, seul `application.properties` compte : **Bonjour**."
+    },
+    {
+     "do": "send",
+     "path": [
+      "base",
+      "run",
+      "out"
+     ],
+     "label": "Bonjour",
+     "tone": "y"
+    },
+    {
+     "do": "wait",
+     "ms": 900
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "dev",
+       "dim": false
+      },
+      {
+       "id": "run",
+       "sub": "profil actif : dev"
+      }
+     ],
+     "link": [
+      {
+       "from": "dev",
+       "to": "run"
+      }
+     ],
+     "hud": [
+      {
+       "label": "profil",
+       "value": "dev",
+       "tone": "g"
+      }
+     ],
+     "say": "`--spring.profiles.active=dev` : Spring Boot lit aussi `application-dev.properties`."
+    },
+    {
+     "do": "send",
+     "path": [
+      "dev",
+      "run",
+      "out"
+     ],
+     "label": "Bonjour (dev)",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "out",
+       "sub": "Bonjour (dev)"
+      }
+     ],
+     "say": "La clé existe dans les deux fichiers : celle du **profil** gagne."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "label": "Qui gagne",
+   "title": "La même clé dans quatre sources : la plus haute gagne",
+   "body": [
+    "Fichier dans le jar, profil, variable d'environnement, ligne de commande."
+   ],
+   "hud": [
+    {
+     "label": "gagnant",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "o1",
+    "res"
+   ],
+   "links": [
+    {
+     "from": "o1",
+     "to": "res"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "send",
+     "path": [
+      "o1",
+      "res"
+     ],
+     "label": "Bonjour",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "res",
+       "sub": "Bonjour"
+      }
+     ],
+     "hud": [
+      {
+       "label": "gagnant",
+       "value": "fichier",
+       "tone": "y"
+      }
+     ],
+     "say": "Seul le fichier du jar : **Bonjour**."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "o2"
+     ],
+     "link": [
+      {
+       "from": "o2",
+       "to": "res"
+      }
+     ],
+     "set": [
+      {
+       "id": "o1",
+       "dim": true
+      }
+     ],
+     "say": "Le profil dev actif : son fichier passe devant, **Bonjour (dev)**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "o2",
+      "res"
+     ],
+     "label": "Bonjour (dev)",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "res",
+       "sub": "Bonjour (dev)"
+      }
+     ],
+     "hud": [
+      {
+       "label": "gagnant",
+       "value": "profil",
+       "tone": "y"
+      }
+     ]
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "o3"
+     ],
+     "link": [
+      {
+       "from": "o3",
+       "to": "res"
+      }
+     ],
+     "set": [
+      {
+       "id": "o2",
+       "dim": true
+      }
+     ],
+     "say": "Une **variable d'environnement** `CONTACTS_GREETING` passe devant les fichiers, profil compris : **Salut**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "o3",
+      "res"
+     ],
+     "label": "Salut",
+     "tone": "b"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "res",
+       "sub": "Salut"
+      }
+     ],
+     "hud": [
+      {
+       "label": "gagnant",
+       "value": "variable",
+       "tone": "b"
+      }
+     ]
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "o4"
+     ],
+     "link": [
+      {
+       "from": "o4",
+       "to": "res"
+      }
+     ],
+     "set": [
+      {
+       "id": "o3",
+       "dim": true
+      }
+     ],
+     "say": "Un **argument** `--contacts.greeting=Hello` passe devant tout le reste : **Hello**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "o4",
+      "res"
+     ],
+     "label": "Hello",
+     "tone": "b"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "res",
+       "sub": "Hello"
+      }
+     ],
+     "hud": [
+      {
+       "label": "gagnant",
+       "value": "argument",
+       "tone": "b"
+      }
+     ]
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+title: "Spring Boot : premiers pas"
+description: "D'où vient Spring et ce qu'apporte Spring Boot, le conteneur qui crée et relie les objets, la configuration, les migrations Flyway, puis une première API REST avec une base : Initializr, entités JPA, Spring Data, service, contrôleur et DTO, Swagger UI. Pour des développeurs Java qui connaissent JPA et découvrent Spring."
+level: beginner
+tags: [java, spring, spring-boot, jpa, rest]
+prerequisites: "Java (classes, interfaces, collections, Optional), Maven, JPA / Hibernate (entité, EntityManager, JPQL) et SQL. Le TP « carnet de contacts » en JPA aide, sans être exigé."
+layers:
+  - title: "Comprendre Spring"
+    summary: "D'où vient Spring, le conteneur qui crée vos objets, ce que Spring Boot ajoute, et les frameworks Java d'aujourd'hui"
+    contents:
+      - { slug: spring-history }
+      - { slug: spring-ioc-container }
+      - { slug: spring-boot-role }
+      - { slug: java-frameworks-today }
+  - title: "Régler et migrer"
+    summary: "Où se règle une application Spring Boot, et comment Flyway versionne un schéma"
+    contents:
+      - { slug: spring-boot-configuration }
+      - { slug: flyway-migrations }
+  - title: "Une première API"
+    summary: "Les contacts du TP JPA en API REST Spring Boot, de l'Initializr à Swagger UI"
+    contents:
+      - { slug: spring-contacts-api-lab }

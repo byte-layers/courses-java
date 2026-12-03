@@ -1,0 +1,1037 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "java-frameworks-today",
+ "title": "Java côté serveur aujourd'hui",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "r",
+   "label": "au démarrage"
+  },
+  {
+   "tone": "g",
+   "label": "à la compilation"
+  },
+  {
+   "tone": "y",
+   "label": "spécification"
+  },
+  {
+   "tone": "v",
+   "label": "framework"
+  },
+  {
+   "tone": "b",
+   "label": "fichier produit"
+  }
+ ],
+ "entities": [
+  {
+   "id": "build",
+   "kind": "layer",
+   "at": [
+    0,
+    -5.5
+   ],
+   "tone": "n",
+   "size": [
+    21,
+    7,
+    1
+   ],
+   "title": "à la compilation"
+  },
+  {
+   "id": "run",
+   "kind": "layer",
+   "at": [
+    0,
+    6.5
+   ],
+   "tone": "n",
+   "size": [
+    21,
+    8,
+    1
+   ],
+   "title": "au démarrage, à chaque instance",
+   "detail": "Ce qui se fait au **démarrage** se refait à chaque lancement, sur chaque instance de l'application."
+  },
+  {
+   "id": "compile",
+   "kind": "node",
+   "at": [
+    0,
+    -5.5
+   ],
+   "tone": "b",
+   "size": [
+    9,
+    1.8,
+    1
+   ],
+   "title": "javac : le bytecode"
+  },
+  {
+   "id": "scan",
+   "kind": "node",
+   "at": [
+    -4.6,
+    4.5
+   ],
+   "tone": "r",
+   "size": [
+    8.5,
+    1.8,
+    1
+   ],
+   "title": "scanner les classes"
+  },
+  {
+   "id": "refl",
+   "kind": "node",
+   "at": [
+    4.6,
+    4.5
+   ],
+   "tone": "r",
+   "size": [
+    8.5,
+    1.8,
+    1
+   ],
+   "title": "lire les annotations",
+   "sub": "par réflexion"
+  },
+  {
+   "id": "di",
+   "kind": "node",
+   "at": [
+    -4.6,
+    8
+   ],
+   "tone": "r",
+   "size": [
+    8.5,
+    1.8,
+    1
+   ],
+   "title": "calculer l'injection"
+  },
+  {
+   "id": "proxy",
+   "kind": "node",
+   "at": [
+    4.6,
+    8
+   ],
+   "tone": "r",
+   "size": [
+    8.5,
+    1.8,
+    1
+   ],
+   "title": "générer les proxies"
+  },
+  {
+   "id": "ready",
+   "kind": "node",
+   "at": [
+    0,
+    13
+   ],
+   "tone": "g",
+   "size": [
+    10,
+    1.8,
+    1
+   ],
+   "title": "prête à répondre"
+  },
+  {
+   "id": "jee",
+   "kind": "layer",
+   "at": [
+    -5.5,
+    -3
+   ],
+   "tone": "y",
+   "size": [
+    10,
+    12,
+    1
+   ],
+   "title": "Jakarta EE",
+   "detail": "**Jakarta EE** : des spécifications (des API et leurs règles), écrites en commun à la fondation Eclipse."
+  },
+  {
+   "id": "cdi",
+   "kind": "node",
+   "at": [
+    0,
+    -2.5
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "jee",
+   "title": "CDI"
+  },
+  {
+   "id": "jpa",
+   "kind": "node",
+   "at": [
+    0,
+    0
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "jee",
+   "title": "Persistence (JPA)"
+  },
+  {
+   "id": "rest",
+   "kind": "node",
+   "at": [
+    0,
+    2.5
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "jee",
+   "title": "RESTful Web Services"
+  },
+  {
+   "id": "mp",
+   "kind": "layer",
+   "at": [
+    5.5,
+    -3
+   ],
+   "tone": "y",
+   "size": [
+    10,
+    12,
+    1
+   ],
+   "title": "MicroProfile",
+   "detail": "**MicroProfile** : des API pour les microservices, en plus d'un petit socle Jakarta EE."
+  },
+  {
+   "id": "mpcfg",
+   "kind": "node",
+   "at": [
+    0,
+    -2.5
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "mp",
+   "title": "Config"
+  },
+  {
+   "id": "mphealth",
+   "kind": "node",
+   "at": [
+    0,
+    0
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "mp",
+   "title": "Health"
+  },
+  {
+   "id": "mpmetrics",
+   "kind": "node",
+   "at": [
+    0,
+    2.5
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    1.6,
+    1
+   ],
+   "in": "mp",
+   "title": "Telemetry"
+  },
+  {
+   "id": "impls",
+   "kind": "node",
+   "at": [
+    0,
+    7
+   ],
+   "tone": "v",
+   "size": [
+    21,
+    2,
+    1
+   ],
+   "title": "des implémentations",
+   "sub": "Open Liberty, WildFly, Payara, Helidon MP…"
+  },
+  {
+   "id": "fw",
+   "kind": "node",
+   "at": [
+    0,
+    -11.5
+   ],
+   "tone": "v",
+   "size": [
+    12,
+    2,
+    1
+   ],
+   "title": "Spring Boot"
+  },
+  {
+   "id": "qcdi",
+   "kind": "node",
+   "at": [
+    -7,
+    -12.5
+   ],
+   "tone": "y",
+   "size": [
+    6.6,
+    2.2,
+    1
+   ],
+   "title": "@Inject",
+   "sub": "CDI"
+  },
+  {
+   "id": "qrest",
+   "kind": "node",
+   "at": [
+    0,
+    -12.5
+   ],
+   "tone": "y",
+   "size": [
+    6.6,
+    2.2,
+    1
+   ],
+   "title": "@Path",
+   "sub": "Jakarta REST"
+  },
+  {
+   "id": "qcfg",
+   "kind": "node",
+   "at": [
+    7,
+    -12.5
+   ],
+   "tone": "y",
+   "size": [
+    6.6,
+    2.2,
+    1
+   ],
+   "title": "@ConfigProperty",
+   "sub": "MicroProfile Config"
+  },
+  {
+   "id": "qarc",
+   "kind": "node",
+   "at": [
+    -7,
+    -5.5
+   ],
+   "tone": "g",
+   "size": [
+    6.4,
+    2,
+    1
+   ],
+   "title": "ArC",
+   "sub": "injection câblée"
+  },
+  {
+   "id": "qroutes",
+   "kind": "node",
+   "at": [
+    0,
+    -5.5
+   ],
+   "tone": "g",
+   "size": [
+    6.4,
+    2,
+    1
+   ],
+   "title": "extension REST",
+   "sub": "routes enregistrées"
+  },
+  {
+   "id": "qconf",
+   "kind": "node",
+   "at": [
+    7,
+    -5.5
+   ],
+   "tone": "g",
+   "size": [
+    6.4,
+    2,
+    1
+   ],
+   "title": "extension Config",
+   "sub": "configuration lue"
+  },
+  {
+   "id": "qstart",
+   "kind": "node",
+   "at": [
+    0,
+    6.5
+   ],
+   "tone": "r",
+   "size": [
+    12,
+    2,
+    1
+   ],
+   "title": "créer les objets"
+  },
+  {
+   "id": "jar",
+   "kind": "node",
+   "at": [
+    -5,
+    -6
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "title": "app.jar",
+   "sub": "+ une JVM"
+  },
+  {
+   "id": "aot",
+   "kind": "node",
+   "at": [
+    5,
+    -6
+   ],
+   "tone": "v",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "title": "traitement AOT",
+   "sub": "Spring, Quarkus, Micronaut"
+  },
+  {
+   "id": "ni",
+   "kind": "node",
+   "at": [
+    0,
+    -1
+   ],
+   "tone": "n",
+   "size": [
+    14,
+    2,
+    1
+   ],
+   "title": "native-image (GraalVM)",
+   "sub": "analyse tout depuis le main"
+  },
+  {
+   "id": "exe",
+   "kind": "node",
+   "at": [
+    0,
+    4
+   ],
+   "tone": "b",
+   "size": [
+    14,
+    2,
+    1
+   ],
+   "title": "un exécutable",
+   "sub": "sans JVM à installer"
+  },
+  {
+   "id": "rules",
+   "kind": "node",
+   "at": [
+    0,
+    9
+   ],
+   "tone": "r",
+   "size": [
+    20,
+    2.2,
+    1
+   ],
+   "title": "monde fermé",
+   "sub": "réflexion à déclarer, classpath figé"
+  }
+ ],
+ "steps": [
+  {
+   "id": "startup",
+   "label": "Le démarrage",
+   "title": "Au démarrage, un framework classique découvre l'application",
+   "body": [
+    "Scanner, lire les annotations, préparer l'injection : refait à chaque lancement."
+   ],
+   "hud": [
+    {
+     "label": "au démarrage",
+     "value": "0 / 4"
+    }
+   ],
+   "show": [
+    "build",
+    "compile",
+    "run"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "compile",
+       "label": "fait"
+      }
+     ],
+     "say": "À la compilation, `javac` produit le bytecode. Le framework, lui, n'a encore rien regardé."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "scan",
+      "refl"
+     ],
+     "hud": [
+      {
+       "label": "au démarrage",
+       "value": "2 / 4",
+       "tone": "r"
+      }
+     ],
+     "say": "Au démarrage, il **scanne** les classes et **lit leurs annotations** par réflexion."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "di",
+      "proxy"
+     ],
+     "hud": [
+      {
+       "label": "au démarrage",
+       "value": "4 / 4",
+       "tone": "r"
+      }
+     ],
+     "say": "Puis il **calcule** qui reçoit quoi et **génère des proxies** (transactions, repositories)."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ready"
+     ],
+     "link": [
+      {
+       "from": "run",
+       "to": "ready"
+      }
+     ],
+     "say": "Alors seulement l'application répond. Chaque nouvelle instance, chaque redémarrage refait ce travail."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "standards",
+   "label": "Les standards",
+   "title": "Jakarta EE et MicroProfile : des spécifications, plusieurs implémentations",
+   "body": [
+    "Une spécification décrit une API ; plusieurs produits l'implémentent."
+   ],
+   "hud": [
+    {
+     "label": "spécifications",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "jee",
+    "cdi",
+    "jpa",
+    "rest"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "spécifications",
+       "value": "Jakarta EE",
+       "tone": "y"
+      }
+     ],
+     "say": "**Jakarta EE** est la suite de Java EE : des **spécifications** comme CDI, JPA ou les services REST."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "mp",
+      "mpcfg",
+      "mphealth",
+      "mpmetrics"
+     ],
+     "hud": [
+      {
+       "label": "spécifications",
+       "value": "+ MicroProfile",
+       "tone": "y"
+      }
+     ],
+     "say": "**MicroProfile** (2016) ajoute ce qu'un microservice demande : configuration, état de santé, télémétrie."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "impls"
+     ],
+     "link": [
+      {
+       "from": "jee",
+       "to": "impls"
+      },
+      {
+       "from": "mp",
+       "to": "impls"
+      }
+     ],
+     "say": "Des **implémentations** concurrentes les mettent en œuvre : le code écrit pour l'API reste le même."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "buildtime",
+   "label": "À la compilation",
+   "title": "Micronaut prépare à la compilation, Helidon allège",
+   "body": [
+    "Le travail rose passe à la compilation : le démarrage n'a plus qu'à créer les objets."
+   ],
+   "hud": [
+    {
+     "label": "au démarrage",
+     "value": "4 / 4"
+    }
+   ],
+   "show": [
+    "build",
+    "compile",
+    "run",
+    "scan",
+    "refl",
+    "di",
+    "proxy",
+    "ready"
+   ],
+   "links": [
+    {
+     "from": "run",
+     "to": "ready"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "scan",
+       "at": [
+        -4.6,
+        -7
+       ],
+       "tone": "g"
+      },
+      {
+       "id": "refl",
+       "at": [
+        4.6,
+        -7
+       ],
+       "tone": "g",
+       "sub": "par le compilateur"
+      }
+     ],
+     "hud": [
+      {
+       "label": "au démarrage",
+       "value": "2 / 4",
+       "tone": "b"
+      }
+     ],
+     "say": "**Micronaut** (2018) lit les annotations **pendant la compilation**, avec des processeurs d'annotations."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "di",
+       "at": [
+        -4.6,
+        -3.5
+       ],
+       "tone": "g"
+      },
+      {
+       "id": "proxy",
+       "at": [
+        4.6,
+        -3.5
+       ],
+       "tone": "g"
+      }
+     ],
+     "hud": [
+      {
+       "label": "au démarrage",
+       "value": "créer les objets",
+       "tone": "g"
+      }
+     ],
+     "say": "Il y prépare aussi l'injection et les proxies : au démarrage, il ne reste qu'à créer les objets."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "ready",
+       "label": "démarrage plus court"
+      }
+     ],
+     "say": "**Helidon** (Oracle, 2018) allège autrement : **SE** est une API Java explicite, où le code déclare lui-même ses routes ; **MP** offre MicroProfile et l'injection."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "quarkus",
+   "label": "Quarkus",
+   "title": "Quarkus : les standards, préparés à la compilation",
+   "body": [
+    "Le code s'écrit avec les API standard ; les extensions de Quarkus les préparent au build."
+   ],
+   "hud": [
+    {
+     "label": "au démarrage",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "qcdi"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "qrest",
+      "qcfg"
+     ],
+     "say": "Avec **Quarkus**, le code s'écrit avec les **API standard** : `@Inject` (CDI), `@Path` (Jakarta REST), `@ConfigProperty` (MicroProfile Config)."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "build",
+      "qarc",
+      "qroutes",
+      "qconf"
+     ],
+     "link": [
+      {
+       "from": "qcdi",
+       "to": "qarc"
+      },
+      {
+       "from": "qrest",
+       "to": "qroutes"
+      },
+      {
+       "from": "qcfg",
+       "to": "qconf"
+      }
+     ],
+     "say": "Au **build**, une **extension** par API lit ces annotations et prépare son travail : ArC câble l'injection, REST enregistre les routes, la configuration est lue."
+    },
+    {
+     "do": "send",
+     "path": [
+      "qcdi",
+      "qarc"
+     ],
+     "label": "préparé",
+     "tone": "g"
+    },
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "scene",
+     "show": [
+      "run",
+      "qstart"
+     ],
+     "link": [
+      {
+       "from": "qarc",
+       "to": "qstart"
+      },
+      {
+       "from": "qroutes",
+       "to": "qstart"
+      },
+      {
+       "from": "qconf",
+       "to": "qstart"
+      }
+     ],
+     "hud": [
+      {
+       "label": "au démarrage",
+       "value": "créer les objets",
+       "tone": "g"
+      }
+     ],
+     "say": "Au démarrage, il reste à **créer les objets** à partir de ce que le build a préparé."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ready"
+     ],
+     "link": [
+      {
+       "from": "qstart",
+       "to": "ready"
+      }
+     ],
+     "set": [
+      {
+       "id": "qcdi",
+       "sub": "ou @Autowired (extension Spring)"
+      }
+     ],
+     "say": "Puis l'application répond. Une extension accepte aussi une partie des annotations de Spring (`@Autowired`, `@Service`), pour faciliter une migration."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "native",
+   "label": "Image native",
+   "title": "L'image native : un exécutable, au prix d'un monde fermé",
+   "body": [
+    "GraalVM compile toute l'application en un exécutable ; Spring Boot 3 le fait aussi."
+   ],
+   "hud": [
+    {
+     "label": "livrable",
+     "value": "jar + JVM"
+    }
+   ],
+   "show": [
+    "jar"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "jar",
+       "label": "java -jar"
+      }
+     ],
+     "say": "Sur la JVM, on livre un **jar** et on l'exécute avec une JVM, qui charge et optimise le code en marchant."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ni",
+      "exe"
+     ],
+     "link": [
+      {
+       "from": "jar",
+       "to": "ni"
+      },
+      {
+       "from": "ni",
+       "to": "exe"
+      }
+     ],
+     "hud": [
+      {
+       "label": "livrable",
+       "value": "exécutable",
+       "tone": "b"
+      }
+     ],
+     "say": "**native-image** (GraalVM) analyse l'application depuis son `main` et en fait un **exécutable** de la plateforme."
+    },
+    {
+     "do": "send",
+     "path": [
+      "jar",
+      "ni",
+      "exe"
+     ],
+     "label": "build",
+     "tone": "b"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "rules"
+     ],
+     "link": [
+      {
+       "from": "exe",
+       "to": "rules"
+      }
+     ],
+     "say": "Il démarre beaucoup plus vite et prend moins de mémoire. En échange, le **monde est fermé** : la réflexion se déclare, le classpath est figé, le build est plus long."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "aot"
+     ],
+     "link": [
+      {
+       "from": "aot",
+       "to": "ni"
+      }
+     ],
+     "say": "Pour Spring, c'est le **traitement AOT** (*ahead-of-time*, préparé au build) de Spring Boot 3 (2022), venu du projet expérimental Spring Native."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

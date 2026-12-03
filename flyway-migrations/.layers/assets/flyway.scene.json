@@ -1,0 +1,904 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "flyway-migrations",
+ "title": "Les migrations avec Flyway",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "y",
+   "label": "migration"
+  },
+  {
+   "tone": "b",
+   "label": "historique"
+  },
+  {
+   "tone": "g",
+   "label": "appliquée"
+  },
+  {
+   "tone": "r",
+   "label": "modifiée"
+  }
+ ],
+ "entities": [
+  {
+   "id": "nv",
+   "kind": "node",
+   "at": [
+    -7.5,
+    0
+   ],
+   "tone": "v",
+   "size": [
+    2.4,
+    2.4
+   ],
+   "title": "V",
+   "sub": "versionnée"
+  },
+  {
+   "id": "n2",
+   "kind": "node",
+   "at": [
+    -4.0,
+    0
+   ],
+   "tone": "y",
+   "size": [
+    2.4,
+    2.4
+   ],
+   "title": "2",
+   "sub": "la version"
+  },
+  {
+   "id": "nu",
+   "kind": "node",
+   "at": [
+    -0.5,
+    0
+   ],
+   "tone": "n",
+   "size": [
+    2.4,
+    2.4
+   ],
+   "title": "__",
+   "sub": "deux _"
+  },
+  {
+   "id": "nd",
+   "kind": "node",
+   "at": [
+    4.0,
+    0
+   ],
+   "tone": "n",
+   "size": [
+    4.4,
+    2.4
+   ],
+   "title": "add_isbn",
+   "sub": "description"
+  },
+  {
+   "id": "ns",
+   "kind": "node",
+   "at": [
+    8.5,
+    0
+   ],
+   "tone": "n",
+   "size": [
+    2.4,
+    2.4
+   ],
+   "title": ".sql",
+   "sub": "du SQL"
+  },
+  {
+   "id": "norder",
+   "kind": "node",
+   "at": [
+    0.5,
+    4.2
+   ],
+   "tone": "n",
+   "size": [
+    18.4,
+    2.0
+   ],
+   "title": "ordre : 1 < 2 < 2.5 < 10",
+   "sub": "comparé comme des nombres, pas comme du texte"
+  },
+  {
+   "id": "dir",
+   "kind": "zone",
+   "at": [
+    -5.2,
+    0
+   ],
+   "size": [
+    9.6,
+    13.0
+   ],
+   "label": "dossier des migrations"
+  },
+  {
+   "id": "v1",
+   "kind": "file",
+   "at": [
+    0,
+    -4.0
+   ],
+   "tone": "y",
+   "size": [
+    8.0,
+    1.6
+   ],
+   "in": "dir",
+   "title": "V1__create_books.sql"
+  },
+  {
+   "id": "v2",
+   "kind": "file",
+   "at": [
+    0,
+    -1.6
+   ],
+   "tone": "y",
+   "size": [
+    8.0,
+    1.6
+   ],
+   "in": "dir",
+   "title": "V2__add_isbn.sql"
+  },
+  {
+   "id": "v3",
+   "kind": "file",
+   "at": [
+    0,
+    0.8
+   ],
+   "tone": "y",
+   "size": [
+    8.0,
+    1.6
+   ],
+   "in": "dir",
+   "title": "V3__create_loans.sql"
+  },
+  {
+   "id": "v4",
+   "kind": "file",
+   "at": [
+    0,
+    3.2
+   ],
+   "tone": "y",
+   "size": [
+    8.0,
+    1.6
+   ],
+   "in": "dir",
+   "title": "V4__add_published_year.sql"
+  },
+  {
+   "id": "rv",
+   "kind": "file",
+   "at": [
+    0,
+    5.6
+   ],
+   "tone": "y",
+   "size": [
+    8.0,
+    1.6
+   ],
+   "in": "dir",
+   "title": "R__books_view.sql"
+  },
+  {
+   "id": "fw",
+   "kind": "program",
+   "at": [
+    5.0,
+    -3.0
+   ],
+   "tone": "i",
+   "size": [
+    3.2,
+    2.0
+   ],
+   "title": "flyway"
+  },
+  {
+   "id": "hist",
+   "kind": "store",
+   "at": [
+    5.0,
+    2.4
+   ],
+   "tone": "b",
+   "size": [
+    8.0,
+    3.0
+   ],
+   "title": "flyway_schema_history",
+   "sub": "vide"
+  },
+  {
+   "id": "hdr",
+   "kind": "node",
+   "at": [
+    0,
+    -4.2
+   ],
+   "tone": "i",
+   "size": [
+    20.0,
+    1.6
+   ],
+   "title": "version · script · checksum"
+  },
+  {
+   "id": "r1",
+   "kind": "node",
+   "at": [
+    0,
+    -2.2
+   ],
+   "tone": "g",
+   "size": [
+    20.0,
+    1.6
+   ],
+   "title": "1 · V1__create_books.sql · 2029607394"
+  },
+  {
+   "id": "r2",
+   "kind": "node",
+   "at": [
+    0,
+    -0.2
+   ],
+   "tone": "g",
+   "size": [
+    20.0,
+    1.6
+   ],
+   "title": "2 · V2__add_isbn.sql · -1661851900"
+  },
+  {
+   "id": "r3",
+   "kind": "node",
+   "at": [
+    0,
+    1.8
+   ],
+   "tone": "g",
+   "size": [
+    20.0,
+    1.6
+   ],
+   "title": "3 · V3__create_loans.sql · -824705043"
+  }
+ ],
+ "steps": [
+  {
+   "id": "naming",
+   "label": "le nom",
+   "title": "Le nom du fichier porte la version",
+   "body": [
+    "Flyway lit la version et la description dans le nom du fichier."
+   ],
+   "show": [
+    "nv",
+    "n2",
+    "nu",
+    "nd",
+    "ns"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "nv",
+       "label": "préfixe"
+      }
+     ],
+     "say": "**V** : une migration **versionnée**, appliquée une seule fois."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "n2",
+       "label": "version"
+      }
+     ],
+     "say": "**2** : sa **version**. Chiffres, avec un point ou un `_` pour 2.5 ou 2_5."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "nu",
+       "label": "séparateur"
+      }
+     ],
+     "say": "**Deux** tirets bas séparent la version de la description."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "nd",
+       "label": "« add isbn »"
+      }
+     ],
+     "say": "La description devient « add isbn » dans l'historique : les `_` deviennent des espaces."
+    },
+    {
+     "do": "scene",
+     "show": [
+      "norder"
+     ],
+     "say": "Les versions se comparent **comme des nombres** : 10 vient après 2."
+    },
+    {
+     "do": "wait",
+     "ms": 2200
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "label": "migrate",
+   "title": "migrate applique ce qui manque, dans l'ordre",
+   "body": [
+    "info montre l'état, migrate applique les migrations en attente et les note."
+   ],
+   "hud": [
+    {
+     "label": "version schéma",
+     "value": "vide"
+    }
+   ],
+   "show": [
+    "dir",
+    "fw",
+    "v1",
+    "v2",
+    "hist"
+   ],
+   "links": [
+    {
+     "from": "fw",
+     "to": "hist"
+    }
+   ],
+   "widgets": [
+    {
+     "kind": "terminal",
+     "title": "terminal",
+     "prompt": "vous@poste",
+     "cwd": "~/library"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "type",
+     "text": "flyway info"
+    },
+    {
+     "do": "output",
+     "text": "| 1 | create books | Pending |"
+    },
+    {
+     "do": "output",
+     "text": "| 2 | add isbn     | Pending |"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v1",
+       "label": "Pending"
+      },
+      {
+       "id": "v2",
+       "label": "Pending"
+      }
+     ],
+     "say": "`info` compare le dossier à l'historique : **deux migrations en attente**."
+    },
+    {
+     "do": "type",
+     "text": "flyway migrate"
+    },
+    {
+     "do": "output",
+     "text": "Creating Schema History table \"main\".\"flyway_schema_history\""
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" to version \"1 - create books\""
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" to version \"2 - add isbn\""
+    },
+    {
+     "do": "send",
+     "path": [
+      "fw",
+      "hist"
+     ],
+     "label": "V1, V2",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v1",
+       "tone": "g",
+       "label": null
+      },
+      {
+       "id": "v2",
+       "tone": "g",
+       "label": null
+      },
+      {
+       "id": "hist",
+       "sub": "2 lignes"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version schéma",
+       "value": "2",
+       "tone": "g"
+      }
+     ],
+     "say": "`migrate` crée la table d'historique, applique **V1 puis V2** et note chacune."
+    },
+    {
+     "do": "scene",
+     "show": [
+      "v3"
+     ],
+     "say": "Un collègue ajoute **V3** dans le dossier."
+    },
+    {
+     "do": "type",
+     "text": "flyway migrate"
+    },
+    {
+     "do": "output",
+     "text": "Current version of schema \"main\": 2"
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" to version \"3 - create loans\""
+    },
+    {
+     "do": "send",
+     "path": [
+      "fw",
+      "hist"
+     ],
+     "label": "V3",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v3",
+       "tone": "g"
+      },
+      {
+       "id": "hist",
+       "sub": "3 lignes"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version schéma",
+       "value": "3",
+       "tone": "g"
+      }
+     ],
+     "say": "Au lancement suivant, Flyway n'applique **que V3** : V1 et V2 sont déjà notées."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "label": "l'historique",
+   "title": "La table flyway_schema_history garde la trace",
+   "body": [
+    "Une ligne par migration appliquée, avec l'empreinte de son fichier."
+   ],
+   "show": [
+    "hdr"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "scene",
+     "show": [
+      "r1"
+     ],
+     "say": "Une **ligne par migration** appliquée : sa version, son fichier…"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "r2",
+      "r3"
+     ],
+     "say": "… dans l'ordre où elles ont été appliquées."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "hdr",
+       "label": "checksum"
+      }
+     ],
+     "say": "La colonne **checksum** : un nombre calculé sur le **contenu** du fichier."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "r3",
+       "label": "success = 1"
+      }
+     ],
+     "say": "Une autre colonne, **success**, vaut 1 : la migration est passée en entier."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "checksum",
+   "label": "fichier modifié",
+   "title": "Une migration appliquée ne se modifie pas",
+   "body": [
+    "Flyway recalcule l'empreinte de chaque fichier et la compare à l'historique."
+   ],
+   "hud": [
+    {
+     "label": "version schéma",
+     "value": "3",
+     "tone": "g"
+    }
+   ],
+   "show": [
+    "dir",
+    "fw",
+    {
+     "id": "v1",
+     "tone": "g"
+    },
+    {
+     "id": "v2",
+     "tone": "g"
+    },
+    {
+     "id": "v3",
+     "tone": "g"
+    },
+    {
+     "id": "hist",
+     "sub": "3 lignes"
+    }
+   ],
+   "links": [
+    {
+     "from": "fw",
+     "to": "hist"
+    }
+   ],
+   "widgets": [
+    {
+     "kind": "terminal",
+     "title": "terminal",
+     "prompt": "vous@poste",
+     "cwd": "~/library"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v2",
+       "tone": "r",
+       "label": "modifiée"
+      }
+     ],
+     "say": "Quelqu'un **modifie V2**, déjà appliquée : il y ajoute une colonne `published_year`."
+    },
+    {
+     "do": "type",
+     "text": "flyway validate"
+    },
+    {
+     "do": "output",
+     "text": "ERROR: Validate failed: Migrations have failed validation",
+     "as": "error"
+    },
+    {
+     "do": "output",
+     "text": "Migration checksum mismatch for migration version 2",
+     "as": "error"
+    },
+    {
+     "do": "output",
+     "text": "-> Applied to database : -1661851900"
+    },
+    {
+     "do": "output",
+     "text": "-> Resolved locally    : -1322617532"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "hist",
+       "label": "refusé : checksum"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version schéma",
+       "value": "3, bloquée",
+       "tone": "r"
+      }
+     ],
+     "say": "Les deux empreintes diffèrent : Flyway **refuse**, `validate` comme `migrate`."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v2",
+       "tone": "g",
+       "label": null
+      },
+      {
+       "id": "hist",
+       "label": null
+      }
+     ],
+     "hud": [
+      {
+       "label": "version schéma",
+       "value": "3",
+       "tone": "g"
+      }
+     ],
+     "say": "Le remède : **remettre V2** tel qu'il était…"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "v4"
+     ],
+     "say": "… et écrire la nouvelle colonne dans une **nouvelle** migration, V4."
+    },
+    {
+     "do": "type",
+     "text": "flyway migrate"
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" to version \"4 - add published year\""
+    },
+    {
+     "do": "send",
+     "path": [
+      "fw",
+      "hist"
+     ],
+     "label": "V4",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "v4",
+       "tone": "g"
+      },
+      {
+       "id": "hist",
+       "sub": "4 lignes"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version schéma",
+       "value": "4",
+       "tone": "g"
+      }
+     ],
+     "say": "V4 passe partout, sur chaque base, comme les autres."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "repeatable",
+   "label": "R__",
+   "title": "Les migrations répétables",
+   "body": [
+    "Une migration R__ n'a pas de version : elle est rejouée quand son contenu change."
+   ],
+   "hud": [
+    {
+     "label": "version schéma",
+     "value": "4",
+     "tone": "g"
+    }
+   ],
+   "show": [
+    "dir",
+    "fw",
+    {
+     "id": "v1",
+     "tone": "g"
+    },
+    {
+     "id": "v2",
+     "tone": "g"
+    },
+    {
+     "id": "v3",
+     "tone": "g"
+    },
+    {
+     "id": "v4",
+     "tone": "g"
+    },
+    {
+     "id": "hist",
+     "sub": "4 lignes"
+    }
+   ],
+   "links": [
+    {
+     "from": "fw",
+     "to": "hist"
+    }
+   ],
+   "widgets": [
+    {
+     "kind": "terminal",
+     "title": "terminal",
+     "prompt": "vous@poste",
+     "cwd": "~/library"
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "scene",
+     "show": [
+      "rv"
+     ],
+     "say": "**R__books_view.sql** recrée une vue : pas de version, seulement une description."
+    },
+    {
+     "do": "type",
+     "text": "flyway migrate"
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" with repeatable migration \"books view\""
+    },
+    {
+     "do": "send",
+     "path": [
+      "fw",
+      "hist"
+     ],
+     "label": "R",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "rv",
+       "tone": "g"
+      }
+     ],
+     "say": "Elle passe **après** les migrations versionnées, et Flyway note son empreinte."
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "rv",
+       "tone": "y",
+       "label": "modifiée"
+      }
+     ],
+     "say": "On **modifie** la vue : la répétable, elle, peut changer."
+    },
+    {
+     "do": "type",
+     "text": "flyway migrate"
+    },
+    {
+     "do": "output",
+     "text": "Migrating schema \"main\" with repeatable migration \"books view\""
+    },
+    {
+     "do": "send",
+     "path": [
+      "fw",
+      "hist"
+     ],
+     "label": "R, rejouée",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "rv",
+       "tone": "g",
+       "label": "rejouée"
+      }
+     ],
+     "say": "Empreinte différente : Flyway la **rejoue**. L'ancienne ligne passe en *Superseded*."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

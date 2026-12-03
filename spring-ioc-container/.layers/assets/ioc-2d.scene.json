@@ -1,0 +1,766 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "spring-ioc-container-2d",
+ "title": "Le conteneur Spring",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "y",
+   "label": "votre code"
+  },
+  {
+   "tone": "g",
+   "label": "Spring"
+  },
+  {
+   "tone": "v",
+   "label": "métadonnées"
+  },
+  {
+   "tone": "r",
+   "label": "erreur"
+  }
+ ],
+ "entities": [
+  {
+   "id": "tp",
+   "kind": "zone",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    26,
+    13
+   ],
+   "label": "sans framework : tout à la main",
+   "tone": "n"
+  },
+  {
+   "id": "main",
+   "kind": "node",
+   "at": [
+    0,
+    -4.2
+   ],
+   "tone": "y",
+   "size": [
+    11,
+    2.2,
+    1
+   ],
+   "in": "tp",
+   "title": "AppConsole.run()",
+   "sub": "écrit chaque new",
+   "detail": "Sans framework, `AppConsole` crée **lui-même** chaque objet, dans le bon ordre, et passe chacun au suivant."
+  },
+  {
+   "id": "em",
+   "kind": "node",
+   "at": [
+    -8,
+    1.5
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "tp",
+   "title": "EntityManager",
+   "sub": "emf.createEntityManager()"
+  },
+  {
+   "id": "repo",
+   "kind": "node",
+   "at": [
+    0,
+    1.5
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "tp",
+   "title": "ContactRepositoryJpa",
+   "sub": "new …(em)"
+  },
+  {
+   "id": "svc",
+   "kind": "node",
+   "at": [
+    8,
+    1.5
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "tp",
+   "title": "ContactService",
+   "sub": "new …(repo)"
+  },
+  {
+   "id": "meta",
+   "kind": "node",
+   "at": [
+    -10,
+    0
+   ],
+   "tone": "v",
+   "size": [
+    6.5,
+    3,
+    1
+   ],
+   "title": "description",
+   "sub": "quels objets, reliés à quoi",
+   "detail": "Les **métadonnées de configuration** : vous dites quels objets existent et de quoi chacun a besoin."
+  },
+  {
+   "id": "ctn",
+   "kind": "zone",
+   "at": [
+    4,
+    0
+   ],
+   "size": [
+    17,
+    12
+   ],
+   "label": "conteneur Spring (ApplicationContext)",
+   "tone": "g"
+  },
+  {
+   "id": "brepo",
+   "kind": "node",
+   "at": [
+    -3.5,
+    -2.5
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "ctn",
+   "title": "contactRepository",
+   "sub": "bean"
+  },
+  {
+   "id": "bsvc",
+   "kind": "node",
+   "at": [
+    3.5,
+    2.5
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "ctn",
+   "title": "contactService",
+   "sub": "bean"
+  },
+  {
+   "id": "app",
+   "kind": "node",
+   "at": [
+    -10,
+    5.5
+   ],
+   "tone": "y",
+   "size": [
+    6.5,
+    2.2,
+    1
+   ],
+   "title": "votre code",
+   "sub": "getBean / injection"
+  },
+  {
+   "id": "xml",
+   "kind": "node",
+   "at": [
+    -9,
+    -4.5
+   ],
+   "tone": "v",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "title": "beans.xml",
+   "sub": "<bean> + <constructor-arg>"
+  },
+  {
+   "id": "jcfg",
+   "kind": "node",
+   "at": [
+    -9,
+    0
+   ],
+   "tone": "v",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "title": "AppConfig.java",
+   "sub": "@Configuration + @Bean"
+  },
+  {
+   "id": "ann",
+   "kind": "node",
+   "at": [
+    -9,
+    4.5
+   ],
+   "tone": "v",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "title": "vos classes",
+   "sub": "@Repository, @Service"
+  },
+  {
+   "id": "ctn2",
+   "kind": "node",
+   "at": [
+    5,
+    0
+   ],
+   "tone": "g",
+   "size": [
+    10,
+    3.2,
+    1
+   ],
+   "title": "conteneur",
+   "sub": "contactRepository, contactService"
+  },
+  {
+   "id": "ctn3",
+   "kind": "layer",
+   "at": [
+    -4,
+    0
+   ],
+   "tone": "g",
+   "size": [
+    16,
+    11,
+    1
+   ],
+   "title": "au démarrage"
+  },
+  {
+   "id": "msvc",
+   "kind": "node",
+   "at": [
+    0,
+    -2.5
+   ],
+   "tone": "y",
+   "size": [
+    9,
+    2.2,
+    1
+   ],
+   "in": "ctn3",
+   "title": "ContactService",
+   "sub": "@Service, demande un repository"
+  },
+  {
+   "id": "mrepo",
+   "kind": "node",
+   "at": [
+    0,
+    2.5
+   ],
+   "tone": "n",
+   "size": [
+    9,
+    2.2,
+    1
+   ],
+   "in": "ctn3",
+   "title": "ContactRepository",
+   "sub": "sans @Repository : inconnu"
+  },
+  {
+   "id": "err",
+   "kind": "node",
+   "at": [
+    9,
+    0
+   ],
+   "tone": "r",
+   "size": [
+    9,
+    3.2,
+    1
+   ],
+   "title": "APPLICATION FAILED TO START",
+   "sub": "required a bean of type … not found"
+  }
+ ],
+ "steps": [
+  {
+   "id": "byhand",
+   "label": "À la main",
+   "title": "Sans framework, AppConsole crée et relie chaque objet",
+   "body": [
+    "Trois new dans le bon ordre : c'est votre code qui assemble l'application."
+   ],
+   "hud": [
+    {
+     "label": "objets créés par",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "tp",
+    "main"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "em"
+     ],
+     "link": [
+      {
+       "from": "main",
+       "to": "em"
+      }
+     ],
+     "say": "`AppConsole` ouvre d'abord un **EntityManager**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "main",
+      "em"
+     ],
+     "label": "createEntityManager()",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "repo"
+     ],
+     "link": [
+      {
+       "from": "main",
+       "to": "repo"
+      },
+      {
+       "from": "repo",
+       "to": "em",
+       "dashed": true
+      }
+     ],
+     "say": "Puis il crée le **repository** et lui passe l'EntityManager.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "main",
+      "repo"
+     ],
+     "label": "new …RepositoryJpa(em)",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "svc"
+     ],
+     "link": [
+      {
+       "from": "main",
+       "to": "svc"
+      },
+      {
+       "from": "svc",
+       "to": "repo",
+       "dashed": true
+      }
+     ],
+     "say": "Enfin le **service**, à qui il passe le repository.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "main",
+      "svc"
+     ],
+     "label": "new ContactService(repo)",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "objets créés par",
+       "value": "votre code",
+       "tone": "y"
+      }
+     ],
+     "say": "Ajouter une classe, changer d'implémentation : il faut **retoucher ce code d'assemblage**."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "container",
+   "label": "Conteneur",
+   "title": "Vous décrivez, le conteneur crée et relie",
+   "body": [
+    "L'inversion de contrôle : ce n'est plus votre code qui fait les new."
+   ],
+   "hud": [
+    {
+     "label": "objets créés par",
+     "value": "—"
+    },
+    {
+     "label": "contactService",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "meta",
+    "ctn"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "brepo"
+     ],
+     "link": [
+      {
+       "from": "meta",
+       "to": "brepo"
+      }
+     ],
+     "say": "Le conteneur lit la description et crée d'abord le **repository**, qui ne dépend de rien ici.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "meta",
+      "brepo"
+     ],
+     "label": "lit la description",
+     "tone": "v"
+    },
+    {
+     "do": "wait",
+     "ms": 500
+    },
+    {
+     "do": "scene",
+     "show": [
+      "bsvc"
+     ],
+     "link": [
+      {
+       "from": "bsvc",
+       "to": "brepo",
+       "label": "injecté"
+      }
+     ],
+     "hud": [
+      {
+       "label": "objets créés par",
+       "value": "Spring",
+       "tone": "g"
+      }
+     ],
+     "say": "Puis le **service** : il voit qu'il lui faut un repository et lui passe celui qu'il a créé.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "brepo",
+      "bsvc"
+     ],
+     "label": "injection",
+     "tone": "g"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "app"
+     ],
+     "link": [
+      {
+       "from": "app",
+       "to": "bsvc"
+      }
+     ],
+     "say": "Ces objets gérés s'appellent des **beans**. Votre code demande `ContactService` : il reçoit le bean prêt."
+    },
+    {
+     "do": "send",
+     "path": [
+      "app",
+      "bsvc"
+     ],
+     "label": "getBean(ContactService)",
+     "reply": "le bean",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "contactService",
+       "value": "un seul exemplaire",
+       "tone": "g"
+      }
+     ],
+     "say": "Redemandé, c'est **le même objet** : un seul exemplaire par bean, par défaut (singleton)."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "metadata",
+   "label": "XML, Java, annotations",
+   "title": "Trois écritures de la même description",
+   "body": [
+    "XML, classe Java ou annotations : le conteneur obtient les mêmes beans."
+   ],
+   "hud": [
+    {
+     "label": "beans obtenus",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "ctn2"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 600
+    },
+    {
+     "do": "scene",
+     "show": [
+      "xml"
+     ],
+     "link": [
+      {
+       "from": "xml",
+       "to": "ctn2"
+      }
+     ],
+     "say": "L'écriture historique : un fichier **XML**, une balise `<bean>` par objet.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "xml",
+      "ctn2"
+     ],
+     "label": "<bean>",
+     "tone": "v"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "jcfg"
+     ],
+     "link": [
+      {
+       "from": "jcfg",
+       "to": "ctn2"
+      }
+     ],
+     "say": "Une **classe Java** marquée `@Configuration`, une méthode `@Bean` par objet.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "jcfg",
+      "ctn2"
+     ],
+     "label": "@Bean",
+     "tone": "v"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ann"
+     ],
+     "link": [
+      {
+       "from": "ann",
+       "to": "ctn2"
+      }
+     ],
+     "say": "Ou des **annotations** sur vos classes, que Spring trouve en parcourant vos paquets.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "ann",
+      "ctn2"
+     ],
+     "label": "@Service",
+     "tone": "v"
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "beans obtenus",
+       "value": "les mêmes",
+       "tone": "g"
+      }
+     ],
+     "say": "Trois écritures, le même résultat : deux beans, le service relié au repository."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "missing",
+   "label": "Bean manquant",
+   "title": "Un bean demandé, mais jamais décrit",
+   "body": [
+    "Le conteneur vérifie tout au démarrage : il refuse de démarrer plutôt que d'échouer plus tard."
+   ],
+   "hud": [
+    {
+     "label": "démarrage",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "ctn3",
+    "msvc",
+    "mrepo"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "link": [
+      {
+       "from": "msvc",
+       "to": "mrepo",
+       "dashed": true
+      }
+     ],
+     "say": "`ContactService` porte `@Service` : le conteneur veut le créer, et son constructeur demande un `ContactRepository`."
+    },
+    {
+     "do": "wait",
+     "ms": 900
+    },
+    {
+     "do": "scene",
+     "show": [
+      "err"
+     ],
+     "link": [
+      {
+       "from": "ctn3",
+       "to": "err"
+      }
+     ],
+     "hud": [
+      {
+       "label": "démarrage",
+       "value": "échec",
+       "tone": "r"
+      }
+     ],
+     "say": "Mais `ContactRepository` a perdu son `@Repository` : **aucun bean** de ce type n'est décrit.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "ctn3",
+      "err"
+     ],
+     "label": "bean introuvable",
+     "tone": "r"
+    },
+    {
+     "do": "scene",
+     "hide": [
+      "err"
+     ],
+     "set": [
+      {
+       "id": "mrepo",
+       "tone": "y",
+       "sub": "@Repository : bean"
+      }
+     ],
+     "hud": [
+      {
+       "label": "démarrage",
+       "value": "ok",
+       "tone": "g"
+      }
+     ],
+     "say": "Le message nomme la classe, le paramètre et le type qui manque : on remet l'annotation, et ça démarre."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

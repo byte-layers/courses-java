@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: contacts-api
+  datasource:
+    url: jdbc:h2:mem:contacts
+  h2:
+    console:
+      enabled: true
+  jpa:
+    show-sql: true
+
+server:
+  port: 8481

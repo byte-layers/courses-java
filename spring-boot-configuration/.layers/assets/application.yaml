@@ -1,0 +1,10 @@
+# application.yaml : les mêmes réglages que
+#   spring.application.name=contacts
+#   contacts.greeting=Bonjour
+#   contacts.page-size=20
+spring:
+  application:
+    name: contacts
+contacts:
+  greeting: Bonjour
+  page-size: 20

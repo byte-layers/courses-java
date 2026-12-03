@@ -8,4 +8,10 @@ Référence technique : **Java 25 (LTS)**, **Spring Boot 4.2**, Maven.
 
 `flyway-migrations` ne cite aucune pile : il sert aussi au parcours Node (`courses-node`).
 
+| Stack | Titre | Niveau |
+|---|---|---|
+| `spring-boot-intro` | Spring Boot : premiers pas | débutant |
+
+Le détail est dans `stacks/<id>/stack.yml`. Les scènes sont générées par `<contenu>/scenes/*.py` (outils communs dans `tools/scenes/`).
+
 Licence : CC BY-NC-SA 4.0 (voir `LICENSE`).

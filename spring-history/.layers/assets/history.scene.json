@@ -1,0 +1,1008 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "spring-history",
+ "title": "D'où vient Spring",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "g",
+   "label": "code métier"
+  },
+  {
+   "tone": "r",
+   "label": "imposé par EJB"
+  },
+  {
+   "tone": "y",
+   "label": "configuration"
+  },
+  {
+   "tone": "b",
+   "label": "fourni"
+  }
+ ],
+ "entities": [
+  {
+   "id": "as",
+   "kind": "zone",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    16
+   ],
+   "label": "serveur d'applications J2EE",
+   "tone": "n"
+  },
+  {
+   "id": "ejb",
+   "kind": "node",
+   "at": [
+    -4.5,
+    -4
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "in": "as",
+   "title": "ContactBean",
+   "sub": "le code métier"
+  },
+  {
+   "id": "ifaces",
+   "kind": "node",
+   "at": [
+    4.5,
+    -4
+   ],
+   "tone": "r",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "in": "as",
+   "title": "interfaces home + remote",
+   "sub": "imposées par EJB 2"
+  },
+  {
+   "id": "dd",
+   "kind": "node",
+   "at": [
+    -4.5,
+    1
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "in": "as",
+   "title": "ejb-jar.xml",
+   "sub": "descripteur de déploiement"
+  },
+  {
+   "id": "jndi",
+   "kind": "node",
+   "at": [
+    4.5,
+    1
+   ],
+   "tone": "r",
+   "size": [
+    8,
+    2,
+    1
+   ],
+   "in": "as",
+   "title": "recherche JNDI",
+   "sub": "pour trouver un EJB"
+  },
+  {
+   "id": "client",
+   "kind": "program",
+   "at": [
+    0,
+    11
+   ],
+   "tone": "b",
+   "size": [
+    10,
+    2,
+    1
+   ],
+   "title": "code appelant"
+  },
+  {
+   "id": "tomcat",
+   "kind": "zone",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    16
+   ],
+   "label": "Tomcat, simple conteneur web",
+   "tone": "n"
+  },
+  {
+   "id": "ctx",
+   "kind": "layer",
+   "at": [
+    0,
+    -1
+   ],
+   "tone": "v",
+   "size": [
+    17,
+    11,
+    1
+   ],
+   "in": "tomcat",
+   "title": "conteneur Spring",
+   "detail": "Le **conteneur Spring** crée les objets et leur passe leurs dépendances (bit « Le conteneur Spring »)."
+  },
+  {
+   "id": "svc",
+   "kind": "node",
+   "at": [
+    -4,
+    -1.5
+   ],
+   "tone": "g",
+   "size": [
+    6.5,
+    2,
+    1
+   ],
+   "in": "ctx",
+   "title": "ContactService",
+   "sub": "un POJO"
+  },
+  {
+   "id": "dao",
+   "kind": "node",
+   "at": [
+    4,
+    -1.5
+   ],
+   "tone": "g",
+   "size": [
+    6.5,
+    2,
+    1
+   ],
+   "in": "ctx",
+   "title": "ContactDao",
+   "sub": "un POJO"
+  },
+  {
+   "id": "tx",
+   "kind": "node",
+   "at": [
+    0,
+    3
+   ],
+   "tone": "b",
+   "size": [
+    12,
+    1.8,
+    1
+   ],
+   "in": "ctx",
+   "title": "transactions déclarées",
+   "sub": "sans EJB"
+  },
+  {
+   "id": "xml",
+   "kind": "node",
+   "at": [
+    0,
+    11
+   ],
+   "tone": "y",
+   "size": [
+    12,
+    2,
+    1
+   ],
+   "title": "applicationContext.xml",
+   "sub": "qui crée quoi, qui reçoit qui"
+  },
+  {
+   "id": "ee",
+   "kind": "zone",
+   "at": [
+    -5.5,
+    0
+   ],
+   "size": [
+    10,
+    18
+   ],
+   "label": "Java EE, le standard",
+   "tone": "n"
+  },
+  {
+   "id": "ee5",
+   "kind": "node",
+   "at": [
+    0,
+    -4.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.4,
+    1
+   ],
+   "in": "ee",
+   "title": "Java EE 5 · 2006",
+   "sub": "annotations, EJB 3, JPA"
+  },
+  {
+   "id": "ee6",
+   "kind": "node",
+   "at": [
+    0,
+    1.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.4,
+    1
+   ],
+   "in": "ee",
+   "title": "Java EE 6 · 2009",
+   "sub": "CDI : l'injection standard"
+  },
+  {
+   "id": "sp",
+   "kind": "zone",
+   "at": [
+    5.5,
+    0
+   ],
+   "size": [
+    10,
+    18
+   ],
+   "label": "Spring, le framework",
+   "tone": "v"
+  },
+  {
+   "id": "sp25",
+   "kind": "node",
+   "at": [
+    0,
+    -4.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.4,
+    1
+   ],
+   "in": "sp",
+   "title": "Spring 2.5 · 2007",
+   "sub": "@Component, @Autowired"
+  },
+  {
+   "id": "sp30",
+   "kind": "node",
+   "at": [
+    0,
+    1.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.4,
+    1
+   ],
+   "in": "sp",
+   "title": "Spring 3.0 · 2009",
+   "sub": "aussi en Java : @Configuration"
+  },
+  {
+   "id": "xmlless",
+   "kind": "node",
+   "at": [
+    0,
+    12
+   ],
+   "tone": "y",
+   "size": [
+    20,
+    2,
+    1
+   ],
+   "title": "moins de XML, plus d'annotations"
+  },
+  {
+   "id": "jar",
+   "kind": "zone",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    20,
+    17
+   ],
+   "label": "app.jar, lancé par java -jar",
+   "tone": "n"
+  },
+  {
+   "id": "code",
+   "kind": "node",
+   "at": [
+    0,
+    -5
+   ],
+   "tone": "g",
+   "size": [
+    14,
+    2,
+    1
+   ],
+   "in": "jar",
+   "title": "ton code",
+   "sub": "contrôleurs, services, entités"
+  },
+  {
+   "id": "starters",
+   "kind": "node",
+   "at": [
+    -4.5,
+    -0.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "starters",
+   "sub": "un groupe de dépendances"
+  },
+  {
+   "id": "auto",
+   "kind": "node",
+   "at": [
+    4.5,
+    -0.5
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "auto-configuration",
+   "sub": "des réglages par défaut"
+  },
+  {
+   "id": "embedded",
+   "kind": "node",
+   "at": [
+    0,
+    4
+   ],
+   "tone": "b",
+   "size": [
+    14,
+    2,
+    1
+   ],
+   "in": "jar",
+   "title": "serveur web embarqué",
+   "sub": "Tomcat, dans le jar"
+  },
+  {
+   "id": "ask",
+   "kind": "node",
+   "at": [
+    0,
+    12
+   ],
+   "tone": "y",
+   "size": [
+    20,
+    2,
+    1
+   ],
+   "title": "2012 : une demande, SPR-9888",
+   "sub": "démarrer depuis un main()"
+  },
+  {
+   "id": "t17",
+   "kind": "node",
+   "at": [
+    0,
+    -7.5
+   ],
+   "tone": "b",
+   "size": [
+    18,
+    2.2,
+    1
+   ],
+   "title": "2017 · Spring Framework 5",
+   "sub": "WebFlux, le web réactif"
+  },
+  {
+   "id": "t22",
+   "kind": "node",
+   "at": [
+    0,
+    -2.5
+   ],
+   "tone": "b",
+   "size": [
+    18,
+    2.2,
+    1
+   ],
+   "title": "2022 · Spring Boot 3",
+   "sub": "Java 17, jakarta.*, images natives"
+  },
+  {
+   "id": "t25",
+   "kind": "node",
+   "at": [
+    0,
+    2.5
+   ],
+   "tone": "b",
+   "size": [
+    18,
+    2.2,
+    1
+   ],
+   "title": "2025 · Spring Boot 4",
+   "sub": "sur Spring Framework 7"
+  },
+  {
+   "id": "t26",
+   "kind": "node",
+   "at": [
+    0,
+    7.5
+   ],
+   "tone": "g",
+   "size": [
+    18,
+    2.2,
+    1
+   ],
+   "title": "2026 · Spring Boot 4.2",
+   "sub": "novembre 2026"
+  }
+ ],
+ "steps": [
+  {
+   "id": "j2ee",
+   "label": "J2EE",
+   "title": "J2EE et les EJB 2 : beaucoup de code autour du métier",
+   "body": [
+    "Le code métier tient dans une classe ; la plateforme en exige bien plus autour."
+   ],
+   "hud": [
+    {
+     "label": "fichiers à créer",
+     "value": "1"
+    }
+   ],
+   "show": [
+    "as",
+    "ejb",
+    "client"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "ejb",
+       "label": "métier"
+      }
+     ],
+     "say": "Le **code métier** de l'équipe : une classe `ContactBean`, qui crée et cherche des contacts."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ifaces"
+     ],
+     "hud": [
+      {
+       "label": "fichiers à créer",
+       "value": "3",
+       "tone": "r"
+      }
+     ],
+     "say": "EJB 2 exige aussi deux **interfaces** : une pour créer le bean (home), une pour l'appeler (remote)."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "dd"
+     ],
+     "hud": [
+      {
+       "label": "fichiers à créer",
+       "value": "4",
+       "tone": "r"
+      }
+     ],
+     "say": "Et un **descripteur XML** qui déclare le bean, ses transactions, sa sécurité."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "jndi"
+     ],
+     "link": [
+      {
+       "from": "client",
+       "to": "jndi"
+      },
+      {
+       "from": "jndi",
+       "to": "ifaces"
+      },
+      {
+       "from": "ifaces",
+       "to": "ejb"
+      }
+     ],
+     "say": "Pour appeler le bean, le code fait une **recherche JNDI** dans le serveur, puis passe par l'interface."
+    },
+    {
+     "do": "send",
+     "path": [
+      "client",
+      "jndi",
+      "ifaces",
+      "ejb"
+     ],
+     "label": "appel",
+     "tone": "b"
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "ejb",
+       "label": "à déployer pour tester"
+      }
+     ],
+     "say": "Tester `ContactBean` seul ? Il lui faut le serveur d'applications. Chaque essai passe par un déploiement."
+    },
+    {
+     "do": "wait",
+     "ms": 2200
+    }
+   ]
+  },
+  {
+   "id": "spring1",
+   "label": "Spring 1.0",
+   "title": "Spring 1.0 : des objets Java ordinaires et un conteneur léger",
+   "body": [
+    "Des POJO, un fichier XML qui dit qui reçoit qui, et un conteneur qui assemble le tout."
+   ],
+   "hud": [
+    {
+     "label": "serveur EJB",
+     "value": "requis"
+    }
+   ],
+   "show": [
+    "tomcat",
+    "ctx",
+    "svc",
+    "dao",
+    "xml"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "serveur EJB",
+       "value": "inutile",
+       "tone": "g"
+      }
+     ],
+     "say": "Le code métier redevient des **POJO** : des classes Java ordinaires, sans interface imposée."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "link": [
+      {
+       "from": "xml",
+       "to": "ctx"
+      }
+     ],
+     "say": "Un fichier XML décrit les objets à créer et lequel reçoit lequel."
+    },
+    {
+     "do": "send",
+     "path": [
+      "xml",
+      "ctx"
+     ],
+     "label": "lu au démarrage",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "link": [
+      {
+       "from": "svc",
+       "to": "dao"
+      }
+     ],
+     "say": "Le **conteneur Spring** crée `ContactDao`, puis le passe à `ContactService` : c'est l'**injection de dépendances**."
+    },
+    {
+     "do": "send",
+     "path": [
+      "svc",
+      "dao"
+     ],
+     "label": "injecté",
+     "tone": "v"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "tx"
+     ],
+     "say": "Les **transactions** se déclarent aussi, sans EJB. Le tout tourne dans un simple Tomcat, et `ContactService` se teste avec un `new`."
+    },
+    {
+     "do": "wait",
+     "ms": 2200
+    }
+   ]
+  },
+  {
+   "id": "annotations",
+   "label": "Annotations",
+   "title": "Java EE et Spring passent aux annotations",
+   "body": [
+    "Le standard reprend la légèreté de Spring ; Spring, de son côté, s'éloigne du XML."
+   ],
+   "hud": [
+    {
+     "label": "configuration",
+     "value": "XML"
+    }
+   ],
+   "show": [
+    "ee",
+    "sp"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ee5"
+     ],
+     "hud": [
+      {
+       "label": "configuration",
+       "value": "annotations",
+       "tone": "b"
+      }
+     ],
+     "say": "**Java EE 5** (2006) passe aux **annotations** : avec EJB 3, plus d'interface home, le descripteur devient facultatif, la persistance devient **JPA**."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "sp25"
+     ],
+     "say": "**Spring 2.5** (2007) lit lui aussi des annotations : `@Component` pour déclarer, `@Autowired` pour injecter."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ee6",
+      "sp30"
+     ],
+     "say": "Fin 2009, **Java EE 6** standardise l'injection avec **CDI**, et **Spring 3.0** peut aussi se configurer par des classes Java (`@Configuration`)."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "xmlless"
+     ],
+     "link": [
+      {
+       "from": "ee6",
+       "to": "xmlless"
+      },
+      {
+       "from": "sp30",
+       "to": "xmlless"
+      }
+     ],
+     "say": "Les deux mondes se ressemblent désormais. Une application Spring reste pourtant à **assembler** : bibliothèques, versions, serveur, réglages."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "boot",
+   "label": "Spring Boot",
+   "title": "Spring Boot (2014) : l'assemblage tout fait",
+   "body": [
+    "Des dépendances groupées, des réglages par défaut, un serveur dans le jar."
+   ],
+   "hud": [
+    {
+     "label": "à assembler",
+     "value": "tout"
+    }
+   ],
+   "show": [
+    "ask",
+    "jar",
+    "code"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "set": [
+      {
+       "id": "ask",
+       "label": "un main()"
+      }
+     ],
+     "say": "En 2012, une demande dans le suivi de Spring : démarrer une application web depuis un simple `main()`, sans serveur à installer."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "starters"
+     ],
+     "link": [
+      {
+       "from": "starters",
+       "to": "code"
+      }
+     ],
+     "hud": [
+      {
+       "label": "à assembler",
+       "value": "moins",
+       "tone": "b"
+      }
+     ],
+     "say": "Les **starters** : une dépendance, et Spring Boot amène un groupe de bibliothèques aux versions compatibles."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "auto"
+     ],
+     "link": [
+      {
+       "from": "auto",
+       "to": "code"
+      }
+     ],
+     "say": "L'**auto-configuration** regarde ce qui est présent et règle le reste par défaut : une base H2 sur le chemin des classes, une source de données est créée."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "embedded"
+     ],
+     "hud": [
+      {
+       "label": "à assembler",
+       "value": "ton code",
+       "tone": "g"
+      }
+     ],
+     "say": "Le **serveur web est embarqué** : `java -jar app.jar` démarre l'application, Tomcat compris."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "label": "Aujourd'hui",
+   "title": "Depuis : le réactif, Jakarta EE, les images natives",
+   "body": [
+    "Spring et Spring Boot suivent Java et Jakarta EE, et s'ouvrent à la compilation native."
+   ],
+   "hud": [
+    {
+     "label": "version",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "t17"
+   ],
+   "links": [],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "version",
+       "value": "Boot 2",
+       "tone": "b"
+      }
+     ],
+     "say": "**Spring Framework 5** (2017) ajoute **WebFlux**, un web réactif et non bloquant, à côté du Spring MVC classique."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "t22"
+     ],
+     "link": [
+      {
+       "from": "t17",
+       "to": "t22"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version",
+       "value": "Boot 3",
+       "tone": "b"
+      }
+     ],
+     "say": "**Spring Boot 3** (2022) exige Java 17, passe de `javax.*` à `jakarta.*`, et sait produire une **image native** avec GraalVM."
+    },
+    {
+     "do": "wait",
+     "ms": 800
+    },
+    {
+     "do": "scene",
+     "show": [
+      "t25"
+     ],
+     "link": [
+      {
+       "from": "t22",
+       "to": "t25"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version",
+       "value": "Boot 4",
+       "tone": "b"
+      }
+     ],
+     "say": "**Spring Boot 4** (novembre 2025) repose sur Spring Framework 7."
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "t26"
+     ],
+     "link": [
+      {
+       "from": "t25",
+       "to": "t26"
+      }
+     ],
+     "hud": [
+      {
+       "label": "version",
+       "value": "Boot 4.2",
+       "tone": "g"
+      }
+     ],
+     "say": "**Spring Boot 4.2** sort en novembre 2026."
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

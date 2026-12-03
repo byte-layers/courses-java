@@ -1,0 +1,857 @@
+{
+ "format": "bl-scenes/0.3",
+ "id": "spring-boot-role-2d",
+ "title": "Ce que Spring Boot ajoute",
+ "lang": "fr",
+ "kit": "plan",
+ "legend": [
+  {
+   "tone": "y",
+   "label": "votre projet"
+  },
+  {
+   "tone": "g",
+   "label": "Spring Boot"
+  },
+  {
+   "tone": "b",
+   "label": "bibliothèque"
+  },
+  {
+   "tone": "n",
+   "label": "à faire à la main"
+  },
+  {
+   "tone": "r",
+   "label": "erreur"
+  }
+ ],
+ "entities": [
+  {
+   "id": "sp",
+   "kind": "zone",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    26,
+    13
+   ],
+   "label": "Spring seul : à vous de tout fournir",
+   "tone": "n"
+  },
+  {
+   "id": "app0",
+   "kind": "node",
+   "at": [
+    0,
+    -4.2
+   ],
+   "tone": "y",
+   "size": [
+    9,
+    2.2,
+    1
+   ],
+   "in": "sp",
+   "title": "votre application",
+   "sub": "contrôleurs, services"
+  },
+  {
+   "id": "deps",
+   "kind": "node",
+   "at": [
+    -8,
+    1.2
+   ],
+   "tone": "n",
+   "size": [
+    7,
+    2.4,
+    1
+   ],
+   "in": "sp",
+   "title": "dépendances",
+   "sub": "chaque version, compatible"
+  },
+  {
+   "id": "infra",
+   "kind": "node",
+   "at": [
+    0,
+    1.2
+   ],
+   "tone": "n",
+   "size": [
+    7,
+    2.4,
+    1
+   ],
+   "in": "sp",
+   "title": "beans d'infrastructure",
+   "sub": "DataSource, EntityManagerFactory…"
+  },
+  {
+   "id": "srv",
+   "kind": "node",
+   "at": [
+    8,
+    1.2
+   ],
+   "tone": "n",
+   "size": [
+    7,
+    2.4,
+    1
+   ],
+   "in": "sp",
+   "title": "serveur",
+   "sub": "Tomcat installé, .war déployé"
+  },
+  {
+   "id": "pom",
+   "kind": "node",
+   "at": [
+    -9,
+    0
+   ],
+   "tone": "y",
+   "size": [
+    8,
+    3.2,
+    1
+   ],
+   "title": "pom.xml",
+   "sub": "spring-boot-starter-webmvc"
+  },
+  {
+   "id": "par",
+   "kind": "node",
+   "at": [
+    -9,
+    -5
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "title": "parent 4.2.0",
+   "sub": "fixe les versions"
+  },
+  {
+   "id": "st",
+   "kind": "node",
+   "at": [
+    1,
+    0
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    2.4,
+    1
+   ],
+   "title": "starter-webmvc",
+   "sub": "un besoin : le web"
+  },
+  {
+   "id": "tom",
+   "kind": "node",
+   "at": [
+    10,
+    -4
+   ],
+   "tone": "b",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "title": "tomcat-embed-core",
+   "sub": "11.0.27"
+  },
+  {
+   "id": "jack",
+   "kind": "node",
+   "at": [
+    10,
+    0
+   ],
+   "tone": "b",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "title": "jackson-databind",
+   "sub": "3.1.8"
+  },
+  {
+   "id": "mvc",
+   "kind": "node",
+   "at": [
+    10,
+    4
+   ],
+   "tone": "b",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "title": "spring-webmvc",
+   "sub": "Spring MVC"
+  },
+  {
+   "id": "cp",
+   "kind": "zone",
+   "at": [
+    -8,
+    0
+   ],
+   "size": [
+    11,
+    12
+   ],
+   "label": "classpath et réglages",
+   "tone": "y"
+  },
+  {
+   "id": "h2",
+   "kind": "node",
+   "at": [
+    0,
+    -3
+   ],
+   "tone": "b",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "in": "cp",
+   "title": "h2-2.5.252.jar",
+   "sub": "pilote H2 présent"
+  },
+  {
+   "id": "nourl",
+   "kind": "node",
+   "at": [
+    0,
+    1.5
+   ],
+   "tone": "n",
+   "size": [
+    8,
+    2.2,
+    1
+   ],
+   "in": "cp",
+   "title": "spring.datasource.url",
+   "sub": "absente"
+  },
+  {
+   "id": "ac",
+   "kind": "node",
+   "at": [
+    4,
+    -1
+   ],
+   "tone": "g",
+   "size": [
+    8,
+    3.2,
+    1
+   ],
+   "title": "DataSourceAutoConfiguration",
+   "sub": "@ConditionalOnClass…"
+  },
+  {
+   "id": "ds",
+   "kind": "node",
+   "at": [
+    12,
+    -1
+   ],
+   "tone": "g",
+   "size": [
+    6.5,
+    2.4,
+    1
+   ],
+   "title": "bean dataSource",
+   "sub": "jdbc:h2:mem:…"
+  },
+  {
+   "id": "fail",
+   "kind": "node",
+   "at": [
+    12,
+    4
+   ],
+   "tone": "r",
+   "size": [
+    7.5,
+    2.6,
+    1
+   ],
+   "title": "APPLICATION FAILED",
+   "sub": "Failed to configure a DataSource"
+  },
+  {
+   "id": "jar",
+   "kind": "zone",
+   "at": [
+    -3,
+    0
+   ],
+   "size": [
+    16,
+    12
+   ],
+   "label": "contacts-0.0.1-SNAPSHOT.jar",
+   "tone": "y"
+  },
+  {
+   "id": "cls",
+   "kind": "node",
+   "at": [
+    -3.5,
+    -3
+   ],
+   "tone": "y",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "BOOT-INF/classes",
+   "sub": "votre code"
+  },
+  {
+   "id": "lib",
+   "kind": "node",
+   "at": [
+    3.5,
+    -3
+   ],
+   "tone": "b",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "BOOT-INF/lib",
+   "sub": "68 jars"
+  },
+  {
+   "id": "tc",
+   "kind": "node",
+   "at": [
+    3.5,
+    2
+   ],
+   "tone": "b",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "tomcat-embed-core",
+   "sub": "le serveur, dedans"
+  },
+  {
+   "id": "mf",
+   "kind": "node",
+   "at": [
+    -3.5,
+    2
+   ],
+   "tone": "g",
+   "size": [
+    7,
+    2.2,
+    1
+   ],
+   "in": "jar",
+   "title": "MANIFEST.MF",
+   "sub": "Start-Class"
+  },
+  {
+   "id": "cmd",
+   "kind": "node",
+   "at": [
+    10,
+    0
+   ],
+   "tone": "n",
+   "size": [
+    7.5,
+    2.4,
+    1
+   ],
+   "title": "java -jar",
+   "sub": "rien d'autre à installer"
+  },
+  {
+   "id": "http",
+   "kind": "node",
+   "at": [
+    10,
+    5
+   ],
+   "tone": "g",
+   "size": [
+    7.5,
+    2.2,
+    1
+   ],
+   "title": "Tomcat started",
+   "sub": "port 8080"
+  }
+ ],
+ "steps": [
+  {
+   "id": "before",
+   "label": "Spring seul",
+   "title": "Avec Spring seul, trois choses restent à faire",
+   "body": [
+    "Le conteneur câble vos beans ; le reste de l'application, c'est encore vous."
+   ],
+   "hud": [
+    {
+     "label": "à la main",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "sp",
+    "app0"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "deps"
+     ],
+     "link": [
+      {
+       "from": "app0",
+       "to": "deps"
+      }
+     ],
+     "hud": [
+      {
+       "label": "à la main",
+       "value": "1",
+       "tone": "n"
+      }
+     ],
+     "say": "Choisir chaque **dépendance** et une version compatible avec les autres.",
+     "ms": 400
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "infra"
+     ],
+     "link": [
+      {
+       "from": "app0",
+       "to": "infra"
+      }
+     ],
+     "hud": [
+      {
+       "label": "à la main",
+       "value": "2",
+       "tone": "n"
+      }
+     ],
+     "say": "Déclarer les **beans d'infrastructure** : la `DataSource`, l'`EntityManagerFactory`, les transactions.",
+     "ms": 400
+    },
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "srv"
+     ],
+     "link": [
+      {
+       "from": "app0",
+       "to": "srv"
+      }
+     ],
+     "hud": [
+      {
+       "label": "à la main",
+       "value": "3",
+       "tone": "n"
+      }
+     ],
+     "say": "Installer un **serveur** Tomcat et y déployer l'application, en fichier `.war`.",
+     "ms": 400
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "starters",
+   "label": "Starters",
+   "title": "Un starter : une dépendance pour un besoin",
+   "body": [
+    "Vous déclarez le besoin, le starter tire les bibliothèques ; le parent fixe leurs versions."
+   ],
+   "hud": [
+    {
+     "label": "versions écrites",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "pom",
+    "par"
+   ],
+   "links": [
+    {
+     "from": "par",
+     "to": "pom",
+     "dashed": true
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "show": [
+      "st"
+     ],
+     "link": [
+      {
+       "from": "pom",
+       "to": "st"
+      }
+     ],
+     "hud": [
+      {
+       "label": "versions écrites",
+       "value": "0",
+       "tone": "g"
+      }
+     ],
+     "say": "Le `pom.xml` déclare **un** starter, sans version : le **parent** `spring-boot-starter-parent` la donne.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "pom",
+      "st"
+     ],
+     "label": "dépendance",
+     "tone": "y"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "tom",
+      "jack",
+      "mvc"
+     ],
+     "link": [
+      {
+       "from": "st",
+       "to": "tom"
+      },
+      {
+       "from": "st",
+       "to": "jack"
+      },
+      {
+       "from": "st",
+       "to": "mvc"
+      }
+     ],
+     "say": "Le starter tire **Tomcat embarqué**, **Jackson** pour le JSON et **Spring MVC**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "st",
+      "tom"
+     ],
+     "label": "tire",
+     "tone": "b"
+    },
+    {
+     "do": "send",
+     "path": [
+      "st",
+      "jack"
+     ],
+     "label": "tire",
+     "tone": "b"
+    },
+    {
+     "do": "send",
+     "path": [
+      "st",
+      "mvc"
+     ],
+     "label": "tire",
+     "tone": "b"
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "autoconfig",
+   "label": "Auto-configuration",
+   "title": "Une auto-configuration crée un bean si ses conditions passent",
+   "body": [
+    "H2 présent, aucune url : Spring Boot crée une base en mémoire."
+   ],
+   "hud": [
+    {
+     "label": "DataSource",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "cp",
+    "h2",
+    "nourl",
+    "ac"
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "link": [
+      {
+       "from": "h2",
+       "to": "ac"
+      },
+      {
+       "from": "nourl",
+       "to": "ac",
+       "dashed": true
+      }
+     ],
+     "say": "Au démarrage, `DataSourceAutoConfiguration` teste ses **conditions** : les classes JDBC sont là, aucune `DataSource` déclarée."
+    },
+    {
+     "do": "send",
+     "path": [
+      "h2",
+      "ac"
+     ],
+     "label": "pilote trouvé",
+     "tone": "b"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "ds"
+     ],
+     "link": [
+      {
+       "from": "ac",
+       "to": "ds"
+      }
+     ],
+     "hud": [
+      {
+       "label": "DataSource",
+       "value": "jdbc:h2:mem:…",
+       "tone": "g"
+      }
+     ],
+     "say": "Le pilote **H2** est sur le classpath et aucune url n'est réglée : elle crée une base **en mémoire**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "ac",
+      "ds"
+     ],
+     "label": "crée",
+     "tone": "g"
+    },
+    {
+     "do": "wait",
+     "ms": 1200
+    },
+    {
+     "do": "scene",
+     "hide": [
+      "ds",
+      "h2"
+     ],
+     "show": [
+      "fail"
+     ],
+     "link": [
+      {
+       "from": "ac",
+       "to": "fail"
+      }
+     ],
+     "hud": [
+      {
+       "label": "DataSource",
+       "value": "aucune",
+       "tone": "r"
+      }
+     ],
+     "say": "On retire H2 du `pom.xml` : plus de pilote, et toujours aucune url : l'application **refuse de démarrer**.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "ac",
+      "fail"
+     ],
+     "label": "pas d'url",
+     "tone": "r"
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  },
+  {
+   "id": "jar",
+   "label": "Jar exécutable",
+   "title": "Un jar qui contient tout, serveur compris",
+   "body": [
+    "`./mvnw package` produit un jar ; `java -jar` le lance, Tomcat démarre dedans."
+   ],
+   "hud": [
+    {
+     "label": "à installer",
+     "value": "—"
+    }
+   ],
+   "show": [
+    "jar",
+    "cls",
+    "lib",
+    "tc",
+    "mf"
+   ],
+   "links": [
+    {
+     "from": "lib",
+     "to": "tc",
+     "dashed": true
+    }
+   ],
+   "script": [
+    {
+     "do": "wait",
+     "ms": 700
+    },
+    {
+     "do": "scene",
+     "hud": [
+      {
+       "label": "à installer",
+       "value": "aucun",
+       "tone": "g"
+      }
+     ],
+     "say": "Le jar range **votre code** et les **68 bibliothèques** dont il dépend, Tomcat compris."
+    },
+    {
+     "do": "wait",
+     "ms": 900
+    },
+    {
+     "do": "scene",
+     "show": [
+      "cmd"
+     ],
+     "link": [
+      {
+       "from": "cmd",
+       "to": "mf"
+      }
+     ],
+     "say": "`java -jar` lit le **manifeste**, qui donne la classe à lancer : votre `ContactsApplication`.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "cmd",
+      "mf"
+     ],
+     "label": "java -jar",
+     "tone": "n"
+    },
+    {
+     "do": "scene",
+     "show": [
+      "http"
+     ],
+     "link": [
+      {
+       "from": "tc",
+       "to": "http"
+      }
+     ],
+     "say": "Spring démarre, puis **Tomcat embarqué** écoute sur le port 8080.",
+     "ms": 400
+    },
+    {
+     "do": "send",
+     "path": [
+      "tc",
+      "http"
+     ],
+     "label": "démarre",
+     "tone": "g"
+    },
+    {
+     "do": "wait",
+     "ms": 2400
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 title: "06 - Joindre une seconde table, puis exporter en CSV : les naissances de 2022 par région"
-description: "Écrire Regions : les naissances de 2022 par département, jointes au Code officiel géographique par joinOn ... with ... rightJoinColumns. Voir la jointure interne perdre la Corse en silence et la jointure externe gauche la montrer, réparer la table de référence avec appendRow, puis agréger par région, joindre les noms des régions et écrire le résultat avec write().csv."
+description: "Écrire Regions : les naissances de 2022 par département, jointes au Code officiel géographique avec joinOn. Comparer une jointure interne et une jointure externe gauche, corriger la table de référence, puis agréger par région et écrire le résultat en CSV."
 ---
 
 Le Fichier des prénoms ne connaît que des codes de département. Pour compter les naissances **par région**, il faut une seconde table qui dit à quelle région appartient chaque département : c'est `v_departement_2026.csv`, téléchargé à l'étape 01. Relier deux tables par une colonne commune, c'est une **jointure**, le `JOIN` du SQL. Les trois sections sont des **objectifs**, de moins en moins guidés.

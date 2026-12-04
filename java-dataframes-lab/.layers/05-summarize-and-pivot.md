@@ -1,6 +1,6 @@
 ---
 title: "05 - Agréger avec summarize ... by, puis croiser avec pivot"
-description: "Écrire TopNames : les prénoms les plus donnés de 1900 à 2022, par summarize(nombre, sum).by(preusuel, sexe), en gardant les lignes sans année. Puis Trends : un tableau croisé prénom par décennie avec pivot, où une case vide dit qu'un prénom n'était pas encore donné."
+description: "Écrire TopNames : les prénoms les plus donnés de 1900 à 2022, avec une agrégation summarize ... by. Puis Trends : un tableau croisé prénom par décennie avec pivot, et ce que dit une case vide."
 ---
 
 Les deux questions de cette étape ne portent plus sur des lignes mais sur des **totaux** : quels prénoms ont été les plus donnés en 123 ans, et comment quatre prénoms ont évolué de décennie en décennie. C'est le `GROUP BY` du SQL ; Tablesaw l'écrit `summarize(...).by(...)`. Les deux sections sont des **objectifs**.

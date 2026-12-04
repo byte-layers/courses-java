@@ -2,6 +2,10 @@
 
 Un tag `<dossier>/vN` = une version publiée.
 
+## 2026-12-04 — java-dataframes-lab v2
+
+Descriptions des étapes 02, 03, 05 et 06 réécrites : elles donnaient les arguments (summarize(nombre, sum).by(preusuel, sexe)), la chaîne de jointure et l'issue des expériences (zéro perdu, encodage, Corse perdue). Aucun bloc exec, verify ou solution modifié.
+
 ## 2026-12-04 — java-dataframes-lab v1
 
 Lab dataframes Java (contrat 2da7479) : 8 étapes + kit (projet Maven, solutions) ; Tablesaw 0.44.4, DuckDB 2.0.1.0, Fichier des prénoms Insee 2023 + COG 2026 téléchargés avec empreintes. Lint strict propre (1 avertissement beginner-block voulu), rejeu 15/15 (must-fail-first), relecture notée 75 (guidage 0) puis 83,3 après corrections.

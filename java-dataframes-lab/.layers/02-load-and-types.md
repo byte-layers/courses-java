@@ -1,6 +1,6 @@
 ---
 title: "02 - Charger un CSV dans une Table, et typer ses colonnes"
-description: "Lire le Fichier des prénoms avec Table.read().csv, découvrir le séparateur point-virgule, lire structure() et first(). Puis voir les types que Tablesaw déduit, déclarer les valeurs spéciales XXXX et XX comme manquantes, constater qu'un code département perd son zéro, et imposer le type de la colonne."
+description: "Lire le Fichier des prénoms dans une Table avec Table.read().csv, puis faire connaissance avec elle : structure(), premières et dernières lignes. Voir les types que Tablesaw déduit, déclarer les valeurs spéciales du fichier comme manquantes, et imposer le type d'une colonne quand la déduction ne convient pas."
 ---
 
 Un **dataframe** est une table **en mémoire**, rangée par **colonnes** : chaque colonne a un nom et un seul type (entier, texte, date…), et toutes ont le même nombre de lignes. C'est le `DataFrame` de pandas ; dans Tablesaw, c'est la classe `Table`, faite de colonnes `IntColumn`, `StringColumn`, `DoubleColumn`… Les deux sections sont des **objectifs**.

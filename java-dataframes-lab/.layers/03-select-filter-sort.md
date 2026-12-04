@@ -1,6 +1,6 @@
 ---
 title: "03 - Sélectionner, filtrer et trier : les prénoms de 2022 en Haute-Garonne"
-description: "Écrire la classe Top : filtrer les lignes avec where et une Selection combinée par and, écarter la valeur spéciale _PRENOMS_RARES, trier avec sortDescendingOn, garder trois colonnes avec selectColumns et dix lignes avec first. Puis comprendre pourquoi LÉO s'affiche LÃO : l'encodage deviné à la lecture, et l'imposer en UTF-8."
+description: "Écrire la classe Top : les prénoms les plus donnés d'une année dans un département, avec un filtre (where et une Selection), un tri et une sélection de colonnes. Puis regarder de près l'affichage d'un prénom accentué, et régler la lecture du fichier."
 ---
 
 Première question posée aux données : **quels prénoms ont été les plus donnés en 2022 en Haute-Garonne** (département 31) ? Elle demande les trois gestes de base d'un dataframe : garder certaines lignes, les trier, garder certaines colonnes. Les deux sections sont des **objectifs**.

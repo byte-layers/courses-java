@@ -1,6 +1,6 @@
 ---
 title: "05 - Ignorer les lignes fausses : skip, skipLimit et un listener"
-description: "Lire enfin tout le fichier de novembre : le job s'arrête à la première ligne fausse. Le rendre tolérant (faultTolerant) : ignorer les erreurs de lecture et de validation (skip) dans une limite (skipLimit), compter les lignes ignorées dans BATCH_STEP_EXECUTION, dépasser la limite exprès, puis journaliser chaque ligne ignorée avec un SkipListener."
+description: "Lire tout le fichier de novembre, lignes fausses comprises, et voir ce que fait le job. Le rendre tolérant (faultTolerant) : ignorer certaines erreurs (skip) dans une limite (skipLimit), compter les lignes ignorées dans BATCH_STEP_EXECUTION, tester la limite, puis journaliser chaque ligne ignorée avec un SkipListener."
 ---
 
 Jusqu'ici, le reader s'arrêtait à 2 000 contacts, tous corrects. Le fichier complet en contient 20 000, dont quelques-uns faux. Cette étape décide de ce qu'on en fait. Les deux sections sont des **objectifs**.

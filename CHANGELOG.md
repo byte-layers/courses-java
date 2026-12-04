@@ -2,6 +2,10 @@
 
 Un tag `<dossier>/vN` = une version publiée.
 
+## 2026-12-04 — spring-batch-import-lab v2
+
+Descriptions des étapes 03, 05 et 06 réécrites : elles donnaient l'issue des expériences (JobInstanceAlreadyCompleteException, arrêt à la première ligne fausse, panne au 25e chunk et reprise à la ligne 12 002). Aucun bloc exec, verify ou solution modifié.
+
 ## 2026-12-04 — java-dataframes-lab v2
 
 Descriptions des étapes 02, 03, 05 et 06 réécrites : elles donnaient les arguments (summarize(nombre, sum).by(preusuel, sexe)), la chaîne de jointure et l'issue des expériences (zéro perdu, encodage, Corse perdue). Aucun bloc exec, verify ou solution modifié.

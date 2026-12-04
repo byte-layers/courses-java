@@ -1,6 +1,6 @@
 ---
 title: "03 - Relancer le job : JobInstance et JobParameters"
-description: "Relancer le même job et lire le refus de Spring Batch, JobInstanceAlreadyCompleteException : une JobInstance par job et par paramètres identifiants, une JobExecution par lancement. Puis passer le chemin du fichier en paramètre du job, lu par un reader @StepScope : un fichier, une instance."
+description: "Relancer le même job et lire la réponse de Spring Batch dans le journal et dans le JobRepository : ce qu'il appelle une JobInstance et une JobExecution. Puis passer le chemin du fichier en paramètre du job, lu par un reader @StepScope."
 ---
 
 Un import mensuel ne doit pas charger deux fois le même fichier, mais doit pouvoir charger le suivant. Spring Batch règle la question avec les **paramètres** du job. 03.1 montre la règle en la heurtant ; 03.2 s'en sert. Les deux sections sont des **objectifs**.

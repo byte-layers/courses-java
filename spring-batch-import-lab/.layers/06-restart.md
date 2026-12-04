@@ -1,6 +1,6 @@
 ---
 title: "06 - Reprendre après un plantage, au bon chunk"
-description: "Importer le fichier de décembre, sans effacer la base : une ligne trop longue pour sa colonne fait échouer le writer au 25e chunk, annulé seul. Lire l'état laissé dans le JobRepository, trouver et corriger la ligne, relancer le même job avec les mêmes paramètres : la même JobInstance reprend à la ligne 12 002, sans doublon. Puis voir ce que devient la reprise sans gestionnaire de transactions."
+description: "Importer le fichier de décembre sans effacer la base, et le job échoue en route. Lire l'état laissé dans le JobRepository, trouver et corriger la cause, relancer le même job avec les mêmes paramètres et vérifier d'où il repart, et s'il crée des doublons. Puis regarder le rôle du gestionnaire de transactions dans cette reprise."
 ---
 
 Novembre est en base. Décembre arrive, 20 000 nouveaux contacts, et une ligne que personne n'a prévue. Cette étape provoque la panne, puis la reprise. Les deux sections sont des **objectifs**.

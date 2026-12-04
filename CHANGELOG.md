@@ -2,6 +2,10 @@
 
 Un tag `<dossier>/vN` = une version publiée.
 
+## 2026-12-04 — java-dataframes-lab v1
+
+Lab dataframes Java (contrat 2da7479) : 8 étapes + kit (projet Maven, solutions) ; Tablesaw 0.44.4, DuckDB 2.0.1.0, Fichier des prénoms Insee 2023 + COG 2026 téléchargés avec empreintes. Lint strict propre (1 avertissement beginner-block voulu), rejeu 15/15 (must-fail-first), relecture notée 75 (guidage 0) puis 83,3 après corrections.
+
 ## 2026-12-04 — spring-batch-import-lab v1
 
 Lab Spring Batch (contrat 2da7479) : 7 étapes + kit (2 CSV de 20 000 contacts, générateur, schéma, solutions). Lint strict propre, rejeu 14/14 (must-fail-first), relecture notée 76,7 puis 86,7 après corrections.

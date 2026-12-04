@@ -2,6 +2,10 @@
 
 Un tag `<dossier>/vN` = une version publiée.
 
+## 2026-12-04 — spring-batch-import-lab v1
+
+Lab Spring Batch (contrat 2da7479) : 7 étapes + kit (2 CSV de 20 000 contacts, générateur, schéma, solutions). Lint strict propre, rejeu 14/14 (must-fail-first), relecture notée 76,7 puis 86,7 après corrections.
+
 ## 2026-12-04 — v1 publiée
 
 Tags `<dossier>/v1` sur 147d807 pour les 7 contenus et `stacks/spring-boot-intro/v1` ; créés et publiés dans /admin le 2026-12-04 à la demande de Boris (pages publiques en 200).

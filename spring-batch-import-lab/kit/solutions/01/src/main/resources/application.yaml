@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: contacts-batch
+  datasource:
+    url: jdbc:h2:file:./data/contacts
+    username: sa
+  batch:
+    jdbc:
+      initialize-schema: always

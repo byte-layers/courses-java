@@ -28,4 +28,43 @@ contract:
   validated_on: 2026-12-04
 ---
 
-> Contrat proposé par Claude d'après le lab spring-contacts-api-lab, validé d'avance par Boris (« vas y créer les contrats à partir de notre précédent lab et enchaîne », 2026-12-04) ; contenu à écrire.
+Chaque mois, un système exporte les contacts de l'entreprise dans un fichier CSV de 20 000 lignes, qu'il faut charger dans une base. Une boucle `for` qui lit et insère ligne par ligne fait l'affaire jusqu'au jour où la ligne 12 346 est fausse : faut-il tout recommencer, et comment savoir ce qui est déjà en base ? Dans ce lab, vous écrivez cet import avec **Spring Batch**, le module de Spring pour les **traitements par lots** (*batch*) : il lit le fichier par paquets, les **chunks**, écarte les lignes invalides, note son état dans des tables de la base, et reprend après un plantage là où il s'était arrêté.
+
+**Niveau** : vous découvrez Spring Batch. Vous connaissez Java (records, lambdas), Maven, le SQL, le format CSV et les bases de Spring Boot : générer un projet sur Spring Initializr, `application.yaml`, les beans déclarés par `@Configuration` et `@Bean`, l'injection par constructeur. Pour les revoir : les bits [Ce que Spring Boot ajoute à Spring](https://byte-layers.com/fr/bits/spring-boot-role) et [Régler une application Spring Boot](https://byte-layers.com/fr/bits/spring-boot-configuration) ; le lab [spring-contacts-api-lab](https://byte-layers.com/fr/labs/spring-contacts-api-lab) est une lecture possible, pas un prérequis.
+
+**Ce qu'il faut** :
+
+- un **JDK 25** (LTS) ; le lab est testé avec Java 25.0.2 et Spring Boot 4.2.0, qui apporte Spring Batch 6.1.0 et H2 2.5 ; Maven n'est pas nécessaire, le projet apporte son propre lanceur (`mvnw`) ;
+- `git`, `curl` et `unzip` ;
+- un éditeur ou un IDE Java, par exemple IntelliJ IDEA ou VS Code avec l'extension Java.
+
+Aucun serveur n'est à installer : la base est **H2**, écrite dans un fichier du projet, et l'application s'arrête d'elle-même à la fin du traitement. Le kit, dans le dépôt public du cours, donne deux fichiers de contacts (novembre et décembre, données fictives, quelques lignes fausses à des places connues), le programme qui les a générés (`GenerateContacts.java`) et le SQL de la table `contact`. Il contient aussi `solutions/`, la solution de chaque étape, en dernier recours. Le projet, vous le générez et l'écrivez.
+
+Voici ce que fait le job que vous allez écrire. Le **reader** lit une ligne du fichier, le **processor** la valide et la nettoie, et le **writer** écrit en base un paquet de 500 contacts d'un coup ; chaque paquet est une transaction, et après chacune Spring Batch note dans son **JobRepository** où il en est :
+
+```mermaid
+flowchart LR
+  F[contacts-2026-11.csv] --> R[reader<br/>FlatFileItemReader]
+  R -->|un contact| P[processor<br/>ContactProcessor]
+  P -->|500 contacts| W[writer<br/>JdbcBatchItemWriter]
+  W --> C[(table contact)]
+  W -. après chaque chunk .-> B[(tables BATCH_*<br/>JobRepository)]
+```
+
+La table `contact` et les tables `BATCH_*` sont dans la même base, le fichier H2 : c'est ce qui permet d'écrire un paquet de contacts et l'état du traitement dans la même transaction.
+
+| Étape | Ce que vous faites | Rôle |
+|---|---|---|
+| 01 | Générer le projet, configurer une base H2 en fichier, lire les tables `BATCH_*` | support, puis objectif |
+| 02 | Écrire un premier job : lire le fichier par chunks de 500 | objectif |
+| 03 | Relancer le même job, puis passer le fichier en paramètre : `JobInstance` et `JobParameters` | objectif, avec une expérience |
+| 04 | Valider et normaliser chaque contact, puis l'écrire en base | objectif |
+| 05 | Ignorer les lignes fausses : `skip`, `skipLimit` et un listener | objectif, avec une expérience |
+| 06 | Faire planter l'import de décembre, corriger, reprendre au bon chunk | objectif, avec une expérience |
+| 07 | Ajouter un rapport de fin, à vous | objectif, moins guidé |
+
+Chaque « À écrire » donne le lien vers la documentation, puis un indice et la solution en recours. L'étape 07 est moins guidée : un cahier des charges, pas de squelette.
+
+Les fichiers du lab vivent dans `~/byte-layers/java/contacts-batch`, et le dépôt du cours dans `~/byte-layers/java/courses-java`. La fin de l'étape 07 dit comment tout supprimer.
+
+**Sous Windows**, tapez les commandes dans le terminal **Git Bash**, livré avec Git, et remplacez `./mvnw` par `./mvnw.cmd` si `./mvnw` ne se lance pas.

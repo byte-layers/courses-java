@@ -168,7 +168,7 @@ questions:
 - Une même clé peut venir de plusieurs **sources** : les fichiers du jar, puis les **variables d'environnement** (`CONTACTS_GREETING`), puis les **arguments** (`--contacts.greeting=…`), du plus faible au plus fort.
 - **`@Value`** injecte une valeur ; **`@ConfigurationProperties`** lie un préfixe à un objet typé, déclaré par `@ConfigurationPropertiesScan`.
 
-La suite se pratique dans le lab [Spring Boot : première API avec une base](https://byte-layers.com/fr/labs/spring-contacts-api-lab).
+Pour pratiquer : le lab [Spring Boot : première API avec une base](https://byte-layers.com/fr/labs/spring-contacts-api-lab).
 
 ```ack
 J'ai compris

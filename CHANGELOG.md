@@ -2,6 +2,14 @@
 
 Un tag `<dossier>/vN` = une version publiée.
 
+## Bits agnostiques — 2026-12-08
+
+Retour de Boris : un bit se lit dans n'importe quelle stack. Phrases qui nommaient le parcours ou la stack, supposaient un geste fait ailleurs ou reprenaient l'exemple d'un autre contenu, réécrites ; « La suite : » remplacé par un lien qui dit son sujet (règle et contrôle `bit-agnostic`, layers-platform#309).
+
+- `java-frameworks-today` v2
+- `spring-boot-configuration` v2
+- `spring-history` v2
+
 ## 2026-12-04 — spring-batch-import-lab v2
 
 Descriptions des étapes 03, 05 et 06 réécrites : elles donnaient l'issue des expériences (JobInstanceAlreadyCompleteException, arrêt à la première ligne fausse, panne au 25e chunk et reprise à la ligne 12 002). Aucun bloc exec, verify ou solution modifié.

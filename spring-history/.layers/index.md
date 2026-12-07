@@ -20,7 +20,7 @@ contract:
   validated_on: 2026-12-03
 ---
 
-Spring est né contre une plateforme jugée trop lourde, J2EE, puis cette plateforme s'est simplifiée à son tour, et Spring Boot a changé la façon de démarrer un projet Spring. Ce bit suit cette histoire dans l'ordre, sans entrer dans la syntaxe : ce que chaque étape rendait difficile, et ce que la suivante a retiré. Les annotations citées s'apprennent dans les bits suivants.
+Spring est né contre une plateforme jugée trop lourde, J2EE, puis cette plateforme s'est simplifiée à son tour, et Spring Boot a changé la façon de démarrer un projet Spring. Ce bit suit cette histoire dans l'ordre, sans entrer dans la syntaxe : ce que chaque étape rendait difficile, et ce que la suivante a retiré. Les annotations citées s'apprennent dans [Le conteneur Spring : qui crée vos objets ?](https://byte-layers.com/fr/bits/spring-ioc-container).
 
 **Prérequis** : Java, et savoir ce qu'est une application serveur (une application qui répond à des requêtes, en général HTTP).
 
@@ -142,7 +142,7 @@ questions:
 - **Spring Boot** (2014) **assemble** Spring : starters, auto-configuration, serveur embarqué, `java -jar`.
 - Depuis : WebFlux (2017), Jakarta EE et `jakarta.*`, Spring Boot 3 (2022, images natives), Spring Boot 4 (2025), 4.2 (2026).
 
-La suite : [Le conteneur Spring : qui crée vos objets ?](https://byte-layers.com/fr/bits/spring-ioc-container), puis, pour voir ce qui existe à côté de Spring aujourd'hui, [Java côté serveur aujourd'hui : à côté de Spring](https://byte-layers.com/fr/bits/java-frameworks-today).
+Pour aller plus loin : [Le conteneur Spring : qui crée vos objets ?](https://byte-layers.com/fr/bits/spring-ioc-container), puis, pour voir ce qui existe à côté de Spring aujourd'hui, [Java côté serveur aujourd'hui : à côté de Spring](https://byte-layers.com/fr/bits/java-frameworks-today).
 
 ```ack
 J'ai compris

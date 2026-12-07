@@ -142,7 +142,7 @@ questions:
 - **Quarkus** (2019) fait **au build** le travail du démarrage, avec les API standard, et accepte une partie des annotations de Spring.
 - **GraalVM** produit une **image native** : démarrage rapide, moins de mémoire, mais un **monde fermé** ; Spring Boot 3 y arrive par l'**AOT**.
 
-La suite, pour revenir à Spring Boot : [Régler une application Spring Boot](https://byte-layers.com/fr/bits/spring-boot-configuration).
+Pour revenir à Spring Boot : [Régler une application Spring Boot](https://byte-layers.com/fr/bits/spring-boot-configuration).
 
 ```ack
 J'ai compris
